@@ -1,6 +1,6 @@
 // Chargement du modèle d'IA et inférence avec ONNX Runtime Web.
 // - GPU (WebGPU, modèle fp16) quand l'appareil le permet : rapide ;
-// - CPU (WebAssembly, modèle 8 bits) sinon : plus lent mais universel.
+// - CPU (WebAssembly, poids 8 bits) sinon : plus lent mais universel.
 // Le modèle est téléchargé une seule fois puis conservé dans le cache du navigateur.
 
 const ORT_DIR = new URL('../vendor/ort/', import.meta.url).href;
@@ -93,7 +93,7 @@ export function engineLabel(variant) {
   return {
     fp16: 'GPU (WebGPU, calcul 16 bits)',
     w16: 'GPU (WebGPU, calcul 32 bits)',
-    q8: 'CPU (WebAssembly, modèle 8 bits)',
+    q8: 'CPU (WebAssembly, poids 8 bits)',
   }[variant] || variant;
 }
 

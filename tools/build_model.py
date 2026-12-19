@@ -4,9 +4,10 @@ Construit le modèle de reconnaissance utilisé par Sylva dans le navigateur.
 
 Étapes :
   1. charge un modèle « BioCLIP-like » (OpenCLIP) depuis Hugging Face ;
-  2. exporte l'encodeur d'images en ONNX puis produit deux variantes :
-       - vision_q8   : quantifié 8 bits (moteur CPU / WebAssembly, ~89 Mo)
-       - vision_fp16 : demi-précision (moteur GPU / WebGPU, ~173 Mo)
+  2. exporte l'encodeur d'images en ONNX puis produit trois variantes :
+       - vision_q8   : poids quantifiés en 8 bits, calcul en 32 bits (moteur CPU / WebAssembly, ~99 Mo)
+       - vision_fp16 : demi-précision (moteur GPU / WebGPU avec « shader-f16 », ~173 Mo)
+       - vision_w16  : poids 16 bits, calcul 32 bits (moteur GPU sans « shader-f16 », ~173 Mo)
   3. calcule les « empreintes texte » de chaque espèce de data/species.csv ;
   4. écrit le tout (découpé en morceaux) dans le dossier de sortie.
 
@@ -30,7 +31,7 @@ from pathlib import Path
 import numpy as np
 
 ROOT = Path(__file__).resolve().parent.parent
-BUILD_SCRIPT_VERSION = "1"
+BUILD_SCRIPT_VERSION = "2"
 
 DEFAULT_MODEL = "hf-hub:imageomics/biocap"
 FALLBACK_MODEL = "hf-hub:imageomics/bioclip"
@@ -213,60 +214,77 @@ def export_vision(model, work: Path, size: int) -> tuple[Path, np.ndarray, np.nd
     return fp32, probe, ref
 
 
+def fidelity(a: np.ndarray, b: np.ndarray) -> float:
+    """Cosinus minimal entre deux lots d'empreintes ; 0 si une sortie n'est pas finie (NaN, infini)."""
+    if not (np.isfinite(a).all() and np.isfinite(b).all()):
+        return 0.0
+    return float(cosine_rows(a, b).min())
+
+
 def make_variants(fp32: Path, work: Path, probe: np.ndarray, ref: np.ndarray, skip_fp16: bool) -> dict:
+    import logging
+
     import onnx
     import onnxruntime as ort
-    from onnxruntime.quantization import QuantType, quantize_dynamic
+    from onnxruntime.quantization.matmul_nbits_quantizer import MatMulNBitsQuantizer
+
+    logging.getLogger("onnxruntime.quantization.matmul_nbits_quantizer").setLevel(logging.WARNING)
+    ort.set_default_logger_severity(3)
 
     def run(path: Path) -> np.ndarray:
         sess = ort.InferenceSession(str(path), providers=["CPUExecutionProvider"])
         return sess.run(None, {"pixel_values": probe})[0].astype(np.float32)
 
     out32 = run(fp32)
-    c = cosine_rows(out32, ref).min()
+    c = fidelity(out32, ref)
     log(f"  contrôle ONNX fp32 vs PyTorch : cosinus min = {c:.6f}")
     if c < 0.999:
         raise SystemExit("L'export ONNX ne reproduit pas le modèle PyTorch.")
 
     variants = {}
+
+    # Poids stockés en 16 bits mais calculs en 32 bits : exact, pour les GPU sans « shader-f16 ».
+    w16 = work / "vision_w16.onnx"
+    log("variante w16 (poids 16 bits, calcul 32 bits)…")
+    make_w16(fp32, w16)
+    cw = fidelity(run(w16), out32)
+    log(f"  w16 : {w16.stat().st_size / 1e6:.1f} Mo, cosinus min vs fp32 = {cw:.5f}")
+    if cw < 0.999:
+        raise SystemExit("La variante w16 dégrade trop le modèle.")
+
+    # CPU : quantification des POIDS seuls en 8 bits (blocs de 32) ; les activations restent en 32 bits.
+    # La quantification dynamique classique (activations en 8 bits) abîme trop les modèles ViT/CLIP.
     q8 = work / "vision_q8.onnx"
-    log("quantification 8 bits…")
-    quantize_dynamic(str(fp32), str(q8), weight_type=QuantType.QUInt8, per_channel=False,
-                     op_types_to_quantize=["MatMul", "Gemm"])
-    cq = cosine_rows(run(q8), out32).min()
-    log(f"  q8 : {q8.stat().st_size / 1e6:.1f} Mo, cosinus min vs fp32 = {cq:.4f}")
-    if cq < 0.95:
-        raise SystemExit("La quantification dégrade trop le modèle.")
-    variants["q8"] = {"path": q8, "cos_vs_fp32": round(float(cq), 5)}
+    log("quantification des poids en 8 bits (MatMulNBits)…")
+    quantizer = MatMulNBitsQuantizer(onnx.load(str(fp32)), bits=8, block_size=32, is_symmetric=True,
+                                     op_types_to_quantize=("MatMul",))
+    quantizer.process()
+    quantizer.model.save_model_to_file(str(q8), use_external_data_format=False)
+    cq = fidelity(run(q8), out32)
+    log(f"  q8 : {q8.stat().st_size / 1e6:.1f} Mo, cosinus min vs fp32 = {cq:.5f}")
+    if cq < 0.99:
+        log("  q8 trop imprécis : le moteur CPU utilisera la variante w16 (exacte, plus lourde)")
+        shutil.copyfile(w16, q8)
+        cq = cw
+    variants["q8"] = {"path": q8, "cos_vs_fp32": round(cq, 5)}
 
     if not skip_fp16:
         from onnxruntime.transformers.float16 import convert_float_to_float16
 
         fp16 = work / "vision_fp16.onnx"
         log("conversion en demi-précision (fp16)…")
-        m16 = convert_float_to_float16(onnx.load(str(fp32)), keep_io_types=True)
-        onnx.save(m16, str(fp16))
         try:
-            ch = cosine_rows(run(fp16), out32).min()
+            m16 = convert_float_to_float16(onnx.load(str(fp32)), keep_io_types=True)
+            onnx.save(m16, str(fp16))
+            ch = fidelity(run(fp16), out32)
             log(f"  fp16 : {fp16.stat().st_size / 1e6:.1f} Mo, cosinus min vs fp32 = {ch:.5f}")
-            if ch < 0.99:
-                raise SystemExit("La conversion fp16 dégrade trop le modèle.")
-        except SystemExit:
-            raise
-        except Exception as exc:  # le CPU n'a pas tous les noyaux fp16 : non bloquant
-            ch = None
-            log(f"  fp16 : contrôle CPU impossible ({exc!r}), on continue")
-        variants["fp16"] = {"path": fp16, "cos_vs_fp32": None if ch is None else round(float(ch), 5)}
-
-        # Poids stockés en 16 bits mais calculs en 32 bits : pour les GPU sans « shader-f16 ».
-        w16 = work / "vision_w16.onnx"
-        log("variante GPU sans fp16 (poids 16 bits, calcul 32 bits)…")
-        make_w16(fp32, w16)
-        cw = cosine_rows(run(w16), out32).min()
-        log(f"  w16 : {w16.stat().st_size / 1e6:.1f} Mo, cosinus min vs fp32 = {cw:.5f}")
-        if cw < 0.999:
-            raise SystemExit("La variante w16 dégrade trop le modèle.")
-        variants["w16"] = {"path": w16, "cos_vs_fp32": round(float(cw), 5)}
+            if ch >= 0.99:
+                variants["fp16"] = {"path": fp16, "cos_vs_fp32": round(ch, 5)}
+            else:
+                log("  fp16 trop imprécis : variante ignorée, les GPU utiliseront w16")
+        except Exception as exc:  # non bloquant : les GPU utiliseront w16
+            log(f"  fp16 indisponible ({exc!r}) : les GPU utiliseront w16")
+        variants["w16"] = {"path": w16, "cos_vs_fp32": round(cw, 5)}
     return variants
 
 

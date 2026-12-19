@@ -625,7 +625,7 @@ function showIntroError(msg) {
 function setIntroNote() {
   const standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
   const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
-  let txt = 'Premier lancement : le modèle d’IA (90 à 175 Mo) est téléchargé une seule fois. Le Wi-Fi est conseillé.';
+  let txt = 'Premier lancement : le modèle d’IA (100 à 175 Mo) est téléchargé une seule fois. Le Wi-Fi est conseillé.';
   if (ios && !standalone) txt += ' Astuce : touchez Partager puis « Sur l’écran d’accueil » pour l’installer comme une app.';
   el.introNote.textContent = txt;
 }

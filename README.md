@@ -59,7 +59,7 @@ L'app GitHub sait créer le dépôt mais pas y envoyer un dossier : il faut auss
 5. Safari : `https://github.com/VOTRE-COMPTE/sylva/settings/pages` → Source : « GitHub Actions ».
 6. Suivez le workflow dans l'app GitHub (onglet Actions), puis installez Sylva depuis Safari comme ci-dessus.
 
-Au premier lancement, l'app télécharge le modèle une seule fois (≈ 173 Mo en mode GPU, ≈ 89 Mo en mode CPU) :
+Au premier lancement, l'app télécharge le modèle une seule fois (≈ 173 Mo en mode GPU, ≈ 99 Mo en mode CPU) :
 le Wi-Fi est conseillé. Le moteur est choisi automatiquement : GPU en calcul 16 bits si l'iPhone le permet,
 sinon GPU en calcul 32 bits, sinon CPU. Vous pouvez le forcer dans les réglages.
 
@@ -144,7 +144,7 @@ Ils reconnaissent une espèce en comparant l'image aux noms taxonomiques
 (« Plantae Tracheophyta Magnoliopsida Fagales Fagaceae Quercus robur with common name pedunculate oak »).
 Les empreintes texte sont précalculées par le workflow ; seul l'encodeur d'images tourne sur l'iPhone.
 Trois variantes de l'encodeur sont publiées : `fp16` (GPU, calcul 16 bits), `w16` (GPU sans support 16 bits :
-mêmes poids, calcul 32 bits) et `q8` (CPU, quantifié 8 bits). L'app ne télécharge que celle qu'elle utilise.
+mêmes poids, calcul 32 bits) et `q8` (CPU, poids quantifiés en 8 bits, calcul 32 bits). L'app ne télécharge que celle qu'elle utilise.
 
 ```
 sylva/
