@@ -1,0 +1,14 @@
+{
+  "name": "sylva",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reconnaissance en direct des plantes, fleurs, arbres et champignons (PWA, iOS/Android).",
+  "license": "MIT",
+  "scripts": {
+    "assemble": "python3 tools/assemble_site.py",
+    "serve": "python3 -m http.server 8080 --directory _site"
+  },
+  "devDependencies": {
+    "onnxruntime-web": "1.31.1"
+  }
+}

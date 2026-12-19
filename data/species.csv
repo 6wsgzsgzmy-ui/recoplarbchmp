@@ -1,0 +1,936 @@
+categorie;nom_scientifique;nom_francais;nom_anglais;famille;toxicite;note
+arbre;Quercus robur;Chêne pédonculé;pedunculate oak;Fagaceae;;
+arbre;Quercus petraea;Chêne sessile;sessile oak;Fagaceae;;
+arbre;Quercus pubescens;Chêne pubescent;downy oak;Fagaceae;;
+arbre;Quercus ilex;Chêne vert;holm oak;Fagaceae;;
+arbre;Quercus suber;Chêne-liège;cork oak;Fagaceae;;
+arbre;Quercus rubra;Chêne rouge d'Amérique;northern red oak;Fagaceae;;
+arbre;Quercus cerris;Chêne chevelu;Turkey oak;Fagaceae;;
+arbre;Fagus sylvatica;Hêtre commun;European beech;Fagaceae;;
+arbre;Castanea sativa;Châtaignier;sweet chestnut;Fagaceae;;
+arbre;Betula pendula;Bouleau verruqueux;silver birch;Betulaceae;;
+arbre;Betula pubescens;Bouleau pubescent;downy birch;Betulaceae;;
+arbre;Alnus glutinosa;Aulne glutineux;black alder;Betulaceae;;
+arbre;Carpinus betulus;Charme commun;European hornbeam;Betulaceae;;
+arbre;Ostrya carpinifolia;Charme-houblon;European hop-hornbeam;Betulaceae;;
+arbre;Corylus colurna;Noisetier de Byzance;Turkish hazel;Betulaceae;;
+arbre;Juglans regia;Noyer commun;common walnut;Juglandaceae;;
+arbre;Juglans nigra;Noyer noir;black walnut;Juglandaceae;;
+arbre;Acer pseudoplatanus;Érable sycomore;sycamore maple;Sapindaceae;;
+arbre;Acer platanoides;Érable plane;Norway maple;Sapindaceae;;
+arbre;Acer campestre;Érable champêtre;field maple;Sapindaceae;;
+arbre;Acer monspessulanum;Érable de Montpellier;Montpellier maple;Sapindaceae;;
+arbre;Acer negundo;Érable negundo;box elder;Sapindaceae;;
+arbre;Acer palmatum;Érable du Japon;Japanese maple;Sapindaceae;;
+arbre;Acer saccharinum;Érable argenté;silver maple;Sapindaceae;;
+arbre;Aesculus hippocastanum;Marronnier d'Inde;horse chestnut;Sapindaceae;toxique;Marrons non comestibles, à ne pas confondre avec les châtaignes.
+arbre;Koelreuteria paniculata;Savonnier;goldenrain tree;Sapindaceae;;
+arbre;Fraxinus excelsior;Frêne élevé;European ash;Oleaceae;;
+arbre;Fraxinus ornus;Frêne à fleurs;manna ash;Oleaceae;;
+arbre;Fraxinus angustifolia;Frêne à feuilles étroites;narrow-leaved ash;Oleaceae;;
+arbre;Olea europaea;Olivier;olive tree;Oleaceae;;
+arbre;Tilia cordata;Tilleul à petites feuilles;small-leaved lime;Malvaceae;;
+arbre;Tilia platyphyllos;Tilleul à grandes feuilles;large-leaved lime;Malvaceae;;
+arbre;Tilia tomentosa;Tilleul argenté;silver lime;Malvaceae;;
+arbre;Ulmus minor;Orme champêtre;field elm;Ulmaceae;;
+arbre;Ulmus glabra;Orme des montagnes;wych elm;Ulmaceae;;
+arbre;Celtis australis;Micocoulier de Provence;European nettle tree;Cannabaceae;;
+arbre;Ficus carica;Figuier;common fig;Moraceae;irritant;Le latex peut provoquer des brûlures au soleil.
+arbre;Morus alba;Mûrier blanc;white mulberry;Moraceae;;
+arbre;Morus nigra;Mûrier noir;black mulberry;Moraceae;;
+arbre;Broussonetia papyrifera;Mûrier à papier;paper mulberry;Moraceae;;
+arbre;Maclura pomifera;Oranger des Osages;Osage orange;Moraceae;;
+arbre;Prunus avium;Merisier;wild cherry;Rosaceae;;
+arbre;Prunus cerasus;Griottier;sour cherry;Rosaceae;;
+arbre;Prunus domestica;Prunier;European plum;Rosaceae;;
+arbre;Prunus cerasifera;Prunier myrobolan;cherry plum;Rosaceae;;
+arbre;Prunus padus;Cerisier à grappes;bird cherry;Rosaceae;;
+arbre;Prunus mahaleb;Cerisier de Sainte-Lucie;mahaleb cherry;Rosaceae;;
+arbre;Prunus serrulata;Cerisier du Japon;Japanese cherry;Rosaceae;;
+arbre;Prunus persica;Pêcher;peach;Rosaceae;;
+arbre;Prunus armeniaca;Abricotier;apricot;Rosaceae;;
+arbre;Prunus dulcis;Amandier;almond;Rosaceae;;
+arbre;Malus domestica;Pommier;apple tree;Rosaceae;;
+arbre;Malus sylvestris;Pommier sauvage;European crab apple;Rosaceae;;
+arbre;Pyrus communis;Poirier;European pear;Rosaceae;;
+arbre;Pyrus calleryana;Poirier de Chine;Callery pear;Rosaceae;;
+arbre;Sorbus aucuparia;Sorbier des oiseleurs;rowan;Rosaceae;;
+arbre;Sorbus domestica;Cormier;service tree;Rosaceae;;
+arbre;Sorbus torminalis;Alisier torminal;wild service tree;Rosaceae;;
+arbre;Sorbus aria;Alisier blanc;whitebeam;Rosaceae;;
+arbre;Mespilus germanica;Néflier;medlar;Rosaceae;;
+arbre;Cydonia oblonga;Cognassier;quince;Rosaceae;;
+arbre;Eriobotrya japonica;Néflier du Japon;loquat;Rosaceae;;
+arbre;Populus nigra;Peuplier noir;black poplar;Salicaceae;;
+arbre;Populus alba;Peuplier blanc;white poplar;Salicaceae;;
+arbre;Populus tremula;Tremble;European aspen;Salicaceae;;
+arbre;Populus × canadensis;Peuplier du Canada;Canadian poplar;Salicaceae;;
+arbre;Salix alba;Saule blanc;white willow;Salicaceae;;
+arbre;Salix babylonica;Saule pleureur;weeping willow;Salicaceae;;
+arbre;Salix caprea;Saule marsault;goat willow;Salicaceae;;
+arbre;Platanus × hispanica;Platane commun;London plane;Platanaceae;;
+arbre;Liquidambar styraciflua;Copalme d'Amérique;American sweetgum;Altingiaceae;;
+arbre;Magnolia grandiflora;Magnolia à grandes fleurs;southern magnolia;Magnoliaceae;;
+arbre;Magnolia × soulangeana;Magnolia de Soulange;saucer magnolia;Magnoliaceae;;
+arbre;Liriodendron tulipifera;Tulipier de Virginie;tulip tree;Magnoliaceae;;
+arbre;Robinia pseudoacacia;Robinier faux-acacia;black locust;Fabaceae;toxique;Écorce, feuilles et graines toxiques.
+arbre;Gleditsia triacanthos;Févier d'Amérique;honey locust;Fabaceae;;
+arbre;Cercis siliquastrum;Arbre de Judée;Judas tree;Fabaceae;;
+arbre;Albizia julibrissin;Arbre à soie;Persian silk tree;Fabaceae;;
+arbre;Laburnum anagyroides;Cytise faux-ébénier;common laburnum;Fabaceae;toxique;Toutes les parties sont très toxiques, surtout les graines.
+arbre;Acacia dealbata;Mimosa;silver wattle;Fabaceae;;
+arbre;Styphnolobium japonicum;Sophora du Japon;Japanese pagoda tree;Fabaceae;toxique;
+arbre;Catalpa bignonioides;Catalpa;southern catalpa;Bignoniaceae;;
+arbre;Paulownia tomentosa;Paulownia;princess tree;Paulowniaceae;;
+arbre;Ailanthus altissima;Ailante glanduleux;tree of heaven;Simaroubaceae;;Espèce exotique envahissante.
+arbre;Melia azedarach;Lilas de Perse;chinaberry;Meliaceae;toxique;Fruits très toxiques.
+arbre;Citrus limon;Citronnier;lemon;Rutaceae;;
+arbre;Citrus sinensis;Oranger;sweet orange;Rutaceae;;
+arbre;Diospyros kaki;Plaqueminier kaki;Japanese persimmon;Ebenaceae;;
+arbre;Arbutus unedo;Arbousier;strawberry tree;Ericaceae;;
+arbre;Eucalyptus globulus;Eucalyptus commun;Tasmanian blue gum;Myrtaceae;;
+arbre;Ilex aquifolium;Houx;European holly;Aquifoliaceae;toxique;Baies toxiques.
+arbre;Pinus sylvestris;Pin sylvestre;Scots pine;Pinaceae;;
+arbre;Pinus pinaster;Pin maritime;maritime pine;Pinaceae;;
+arbre;Pinus pinea;Pin parasol;stone pine;Pinaceae;;
+arbre;Pinus nigra;Pin noir;black pine;Pinaceae;;
+arbre;Pinus halepensis;Pin d'Alep;Aleppo pine;Pinaceae;;
+arbre;Pinus mugo;Pin mugo;mountain pine;Pinaceae;;
+arbre;Pinus cembra;Pin cembro;Swiss pine;Pinaceae;;
+arbre;Pinus strobus;Pin de Weymouth;eastern white pine;Pinaceae;;
+arbre;Abies alba;Sapin pectiné;silver fir;Pinaceae;;
+arbre;Abies nordmanniana;Sapin de Nordmann;Nordmann fir;Pinaceae;;
+arbre;Picea abies;Épicéa commun;Norway spruce;Pinaceae;;
+arbre;Picea pungens;Épicéa du Colorado;blue spruce;Pinaceae;;
+arbre;Larix decidua;Mélèze d'Europe;European larch;Pinaceae;;
+arbre;Cedrus atlantica;Cèdre de l'Atlas;Atlas cedar;Pinaceae;;
+arbre;Cedrus libani;Cèdre du Liban;cedar of Lebanon;Pinaceae;;
+arbre;Cedrus deodara;Cèdre de l'Himalaya;deodar cedar;Pinaceae;;
+arbre;Pseudotsuga menziesii;Douglas;Douglas fir;Pinaceae;;
+arbre;Cupressus sempervirens;Cyprès de Provence;Italian cypress;Cupressaceae;;
+arbre;Chamaecyparis lawsoniana;Cyprès de Lawson;Lawson cypress;Cupressaceae;;
+arbre;Thuja occidentalis;Thuya du Canada;northern white cedar;Cupressaceae;toxique;
+arbre;Thuja plicata;Thuya géant;western red cedar;Cupressaceae;;
+arbre;Platycladus orientalis;Thuya d'Orient;Oriental arborvitae;Cupressaceae;;
+arbre;Sequoiadendron giganteum;Séquoia géant;giant sequoia;Cupressaceae;;
+arbre;Sequoia sempervirens;Séquoia à feuilles d'if;coast redwood;Cupressaceae;;
+arbre;Taxodium distichum;Cyprès chauve;bald cypress;Cupressaceae;;
+arbre;Metasequoia glyptostroboides;Métaséquoia;dawn redwood;Cupressaceae;;
+arbre;Taxus baccata;If commun;European yew;Taxaceae;mortel;Toutes les parties sont très toxiques, sauf la chair rouge du fruit (la graine est mortelle).
+arbre;Araucaria araucana;Désespoir des singes;monkey puzzle tree;Araucariaceae;;
+arbre;Ginkgo biloba;Ginkgo;maidenhair tree;Ginkgoaceae;;
+arbre;Trachycarpus fortunei;Palmier de Chine;Chinese windmill palm;Arecaceae;;
+arbre;Phoenix canariensis;Palmier des Canaries;Canary Island date palm;Arecaceae;;
+arbre;Chamaerops humilis;Palmier nain;European fan palm;Arecaceae;;
+arbre;Cordyline australis;Cordyline;cabbage tree;Asparagaceae;;
+arbuste;Corylus avellana;Noisetier;common hazel;Betulaceae;;
+arbuste;Crataegus monogyna;Aubépine monogyne;common hawthorn;Rosaceae;;
+arbuste;Prunus spinosa;Prunellier;blackthorn;Rosaceae;;
+arbuste;Prunus laurocerasus;Laurier-cerise;cherry laurel;Rosaceae;toxique;Feuilles et graines toxiques, à ne pas confondre avec le laurier-sauce.
+arbuste;Rosa canina;Églantier;dog rose;Rosaceae;;
+arbuste;Rosa;Rosier;garden rose;Rosaceae;;
+arbuste;Rubus fruticosus;Ronce commune;blackberry;Rosaceae;;
+arbuste;Rubus idaeus;Framboisier;raspberry;Rosaceae;;
+arbuste;Pyracantha coccinea;Buisson ardent;scarlet firethorn;Rosaceae;;
+arbuste;Cotoneaster horizontalis;Cotonéaster horizontal;wall cotoneaster;Rosaceae;toxique;
+arbuste;Photinia × fraseri;Photinia;red tip photinia;Rosaceae;;
+arbuste;Chaenomeles speciosa;Cognassier du Japon;flowering quince;Rosaceae;;
+arbuste;Spiraea × vanhouttei;Spirée de Van Houtte;bridal wreath spirea;Rosaceae;;
+arbuste;Salix cinerea;Saule cendré;grey willow;Salicaceae;;
+arbuste;Ligustrum vulgare;Troène commun;wild privet;Oleaceae;toxique;Baies toxiques.
+arbuste;Syringa vulgaris;Lilas commun;common lilac;Oleaceae;;
+arbuste;Forsythia × intermedia;Forsythia;border forsythia;Oleaceae;;
+arbuste;Jasminum officinale;Jasmin officinal;common jasmine;Oleaceae;;
+arbuste;Jasminum nudiflorum;Jasmin d'hiver;winter jasmine;Oleaceae;;
+arbuste;Hibiscus syriacus;Hibiscus de Syrie;rose of Sharon;Malvaceae;;
+arbuste;Hibiscus rosa-sinensis;Hibiscus de Chine;Chinese hibiscus;Malvaceae;;
+arbuste;Sambucus nigra;Sureau noir;black elder;Adoxaceae;toxique;Feuilles, écorce et baies crues toxiques.
+arbuste;Viburnum opulus;Viorne obier;guelder rose;Adoxaceae;toxique;Baies crues toxiques.
+arbuste;Viburnum lantana;Viorne lantane;wayfaring tree;Adoxaceae;toxique;
+arbuste;Viburnum tinus;Laurier-tin;laurustinus;Adoxaceae;toxique;
+arbuste;Lonicera periclymenum;Chèvrefeuille des bois;common honeysuckle;Caprifoliaceae;toxique;Baies toxiques.
+arbuste;Lonicera japonica;Chèvrefeuille du Japon;Japanese honeysuckle;Caprifoliaceae;toxique;
+arbuste;Symphoricarpos albus;Symphorine blanche;common snowberry;Caprifoliaceae;toxique;
+arbuste;Weigela florida;Weigela;weigela;Caprifoliaceae;;
+arbuste;Abelia × grandiflora;Abélia;glossy abelia;Caprifoliaceae;;
+arbuste;Cornus sanguinea;Cornouiller sanguin;common dogwood;Cornaceae;;
+arbuste;Cornus mas;Cornouiller mâle;cornelian cherry;Cornaceae;;
+arbuste;Euonymus europaeus;Fusain d'Europe;spindle;Celastraceae;toxique;Fruits très toxiques.
+arbuste;Euonymus japonicus;Fusain du Japon;Japanese spindle;Celastraceae;toxique;
+arbuste;Buxus sempervirens;Buis;common box;Buxaceae;toxique;
+arbuste;Laurus nobilis;Laurier-sauce;bay laurel;Lauraceae;;À ne pas confondre avec le laurier-cerise ou le laurier-rose, toxiques.
+arbuste;Hedera helix;Lierre grimpant;common ivy;Araliaceae;toxique;Baies toxiques.
+arbuste;Fatsia japonica;Fatsia du Japon;Japanese aralia;Araliaceae;;
+arbuste;Pittosporum tobira;Pittosporum du Japon;Japanese pittosporum;Pittosporaceae;;
+arbuste;Escallonia rubra;Escallonia;redclaws;Escalloniaceae;;
+arbuste;Calluna vulgaris;Callune;heather;Ericaceae;;
+arbuste;Erica cinerea;Bruyère cendrée;bell heather;Ericaceae;;
+arbuste;Erica arborea;Bruyère arborescente;tree heath;Ericaceae;;
+arbuste;Vaccinium myrtillus;Myrtille;bilberry;Ericaceae;;
+arbuste;Rhododendron ponticum;Rhododendron pontique;common rhododendron;Ericaceae;toxique;
+arbuste;Rhododendron ferrugineum;Rhododendron ferrugineux;alpenrose;Ericaceae;toxique;
+arbuste;Rhododendron;Azalée, rhododendron;azalea;Ericaceae;toxique;
+arbuste;Camellia japonica;Camélia du Japon;Japanese camellia;Theaceae;;
+arbuste;Daphne mezereum;Bois-joli;mezereon;Thymelaeaceae;toxique;Très toxique, surtout les fruits.
+arbuste;Daphne laureola;Daphné lauréole;spurge laurel;Thymelaeaceae;toxique;
+arbuste;Hippophae rhamnoides;Argousier;sea buckthorn;Elaeagnaceae;;
+arbuste;Elaeagnus × ebbingei;Chalef d'Ebbinge;Ebbinge's silverberry;Elaeagnaceae;;
+arbuste;Frangula alnus;Bourdaine;alder buckthorn;Rhamnaceae;toxique;
+arbuste;Rhamnus cathartica;Nerprun purgatif;common buckthorn;Rhamnaceae;toxique;
+arbuste;Ceanothus;Céanothe;California lilac;Rhamnaceae;;
+arbuste;Berberis vulgaris;Épine-vinette;common barberry;Berberidaceae;;
+arbuste;Berberis aquifolium;Mahonia;Oregon grape;Berberidaceae;;
+arbuste;Nandina domestica;Bambou sacré;heavenly bamboo;Berberidaceae;toxique;
+arbuste;Buddleja davidii;Arbre aux papillons;butterfly bush;Scrophulariaceae;;Espèce exotique envahissante.
+arbuste;Lavandula angustifolia;Lavande vraie;English lavender;Lamiaceae;;
+arbuste;Lavandula stoechas;Lavande papillon;French lavender;Lamiaceae;;
+arbuste;Lavandula × intermedia;Lavandin;lavandin;Lamiaceae;;
+arbuste;Salvia rosmarinus;Romarin;rosemary;Lamiaceae;;
+arbuste;Phlomis fruticosa;Sauge de Jérusalem;Jerusalem sage;Lamiaceae;;
+arbuste;Vitex agnus-castus;Gattilier;chaste tree;Lamiaceae;;
+arbuste;Cistus albidus;Ciste cotonneux;grey-leaved cistus;Cistaceae;;
+arbuste;Cistus monspeliensis;Ciste de Montpellier;Montpellier cistus;Cistaceae;;
+arbuste;Tamarix gallica;Tamaris de France;French tamarisk;Tamaricaceae;;
+arbuste;Vitis vinifera;Vigne;grape vine;Vitaceae;;
+arbuste;Parthenocissus quinquefolia;Vigne vierge;Virginia creeper;Vitaceae;toxique;Baies toxiques.
+arbuste;Parthenocissus tricuspidata;Vigne vierge à trois pointes;Boston ivy;Vitaceae;toxique;
+arbuste;Clematis vitalba;Clématite des haies;old man's beard;Ranunculaceae;toxique;
+arbuste;Wisteria sinensis;Glycine de Chine;Chinese wisteria;Fabaceae;toxique;Graines et gousses toxiques.
+arbuste;Cytisus scoparius;Genêt à balais;common broom;Fabaceae;toxique;
+arbuste;Spartium junceum;Genêt d'Espagne;Spanish broom;Fabaceae;toxique;
+arbuste;Ulex europaeus;Ajonc d'Europe;common gorse;Fabaceae;;
+arbuste;Campsis radicans;Bignone;trumpet vine;Bignoniaceae;;
+arbuste;Cotinus coggygria;Arbre à perruque;smoke tree;Anacardiaceae;;
+arbuste;Rhus typhina;Sumac de Virginie;staghorn sumac;Anacardiaceae;irritant;
+arbuste;Pistacia lentiscus;Pistachier lentisque;mastic tree;Anacardiaceae;;
+arbuste;Myrtus communis;Myrte commun;common myrtle;Myrtaceae;;
+arbuste;Callistemon citrinus;Rince-bouteille;crimson bottlebrush;Myrtaceae;;
+arbuste;Lagerstroemia indica;Lilas des Indes;crape myrtle;Lythraceae;;
+arbuste;Punica granatum;Grenadier;pomegranate;Lythraceae;;
+arbuste;Nerium oleander;Laurier-rose;oleander;Apocynaceae;mortel;Toutes les parties sont très toxiques.
+arbuste;Trachelospermum jasminoides;Jasmin étoilé;star jasmine;Apocynaceae;;
+arbuste;Hydrangea macrophylla;Hortensia;bigleaf hydrangea;Hydrangeaceae;toxique;
+arbuste;Philadelphus coronarius;Seringat;sweet mock-orange;Hydrangeaceae;;
+arbuste;Choisya ternata;Oranger du Mexique;Mexican orange blossom;Rutaceae;;
+arbuste;Fuchsia magellanica;Fuchsia de Magellan;hardy fuchsia;Onagraceae;;
+arbuste;Bougainvillea glabra;Bougainvillier;lesser bougainvillea;Nyctaginaceae;;
+arbuste;Ribes rubrum;Groseillier rouge;redcurrant;Grossulariaceae;;
+arbuste;Ribes nigrum;Cassissier;blackcurrant;Grossulariaceae;;
+arbuste;Ribes uva-crispa;Groseillier à maquereau;gooseberry;Grossulariaceae;;
+arbuste;Juniperus communis;Genévrier commun;common juniper;Cupressaceae;;
+arbuste;Juniperus oxycedrus;Genévrier cade;prickly juniper;Cupressaceae;;
+arbuste;Ruscus aculeatus;Fragon petit-houx;butcher's broom;Asparagaceae;toxique;Baies toxiques.
+arbuste;Hypericum calycinum;Millepertuis à grandes fleurs;Aaron's beard;Hypericaceae;;
+arbuste;Lycium barbarum;Lyciet commun;goji berry;Solanaceae;;
+arbuste;Brugmansia;Trompette des anges;angel's trumpet;Solanaceae;mortel;Toutes les parties sont très toxiques.
+arbuste;Lantana camara;Lantanier;lantana;Verbenaceae;toxique;Baies toxiques.
+arbuste;Plumbago auriculata;Dentelaire du Cap;Cape leadwort;Plumbaginaceae;;
+fleur;Bellis perennis;Pâquerette;common daisy;Asteraceae;;
+fleur;Leucanthemum vulgare;Marguerite commune;oxeye daisy;Asteraceae;;
+fleur;Taraxacum officinale;Pissenlit;common dandelion;Asteraceae;;
+fleur;Achillea millefolium;Achillée millefeuille;yarrow;Asteraceae;;
+fleur;Tussilago farfara;Tussilage;coltsfoot;Asteraceae;;
+fleur;Cirsium vulgare;Cirse commun;spear thistle;Asteraceae;;
+fleur;Cirsium arvense;Cirse des champs;creeping thistle;Asteraceae;;
+fleur;Carduus nutans;Chardon penché;musk thistle;Asteraceae;;
+fleur;Silybum marianum;Chardon-Marie;milk thistle;Asteraceae;;
+fleur;Onopordum acanthium;Onopordon à feuilles d'acanthe;cotton thistle;Asteraceae;;
+fleur;Carlina acaulis;Carline acaule;stemless carline thistle;Asteraceae;;
+fleur;Echinops ritro;Échinops;southern globethistle;Asteraceae;;
+fleur;Centaurea jacea;Centaurée jacée;brown knapweed;Asteraceae;;
+fleur;Centaurea cyanus;Bleuet;cornflower;Asteraceae;;
+fleur;Centaurea scabiosa;Centaurée scabieuse;greater knapweed;Asteraceae;;
+fleur;Cichorium intybus;Chicorée sauvage;chicory;Asteraceae;;
+fleur;Hypochaeris radicata;Porcelle enracinée;catsear;Asteraceae;;
+fleur;Crepis capillaris;Crépide capillaire;smooth hawksbeard;Asteraceae;;
+fleur;Pilosella officinarum;Piloselle;mouse-ear hawkweed;Asteraceae;;
+fleur;Lapsana communis;Lampsane commune;nipplewort;Asteraceae;;
+fleur;Sonchus oleraceus;Laiteron maraîcher;common sowthistle;Asteraceae;;
+fleur;Sonchus asper;Laiteron rude;prickly sowthistle;Asteraceae;;
+fleur;Lactuca serriola;Laitue scariole;prickly lettuce;Asteraceae;;
+fleur;Tragopogon pratensis;Salsifis des prés;meadow salsify;Asteraceae;;
+fleur;Senecio vulgaris;Séneçon commun;common groundsel;Asteraceae;toxique;
+fleur;Jacobaea vulgaris;Séneçon jacobée;common ragwort;Asteraceae;toxique;
+fleur;Senecio inaequidens;Séneçon du Cap;narrow-leaved ragwort;Asteraceae;toxique;Espèce exotique envahissante.
+fleur;Tanacetum vulgare;Tanaisie commune;common tansy;Asteraceae;toxique;
+fleur;Tanacetum parthenium;Grande camomille;feverfew;Asteraceae;;
+fleur;Matricaria chamomilla;Matricaire camomille;chamomile;Asteraceae;;
+fleur;Tripleurospermum inodorum;Matricaire inodore;scentless mayweed;Asteraceae;;
+fleur;Artemisia vulgaris;Armoise commune;mugwort;Asteraceae;irritant;Pollen allergisant.
+fleur;Artemisia absinthium;Absinthe;wormwood;Asteraceae;toxique;
+fleur;Ambrosia artemisiifolia;Ambroisie à feuilles d'armoise;common ragweed;Asteraceae;irritant;Pollen très allergisant. Espèce envahissante à signaler sur signalement-ambroisie.fr.
+fleur;Erigeron canadensis;Vergerette du Canada;Canadian horseweed;Asteraceae;;
+fleur;Erigeron annuus;Vergerette annuelle;annual fleabane;Asteraceae;;
+fleur;Erigeron karvinskianus;Vergerette de Karvinski;Mexican fleabane;Asteraceae;;
+fleur;Solidago canadensis;Solidage du Canada;Canada goldenrod;Asteraceae;;
+fleur;Solidago virgaurea;Verge d'or;European goldenrod;Asteraceae;;
+fleur;Helianthus annuus;Tournesol;common sunflower;Asteraceae;;
+fleur;Helianthus tuberosus;Topinambour;Jerusalem artichoke;Asteraceae;;
+fleur;Arctium lappa;Grande bardane;greater burdock;Asteraceae;;
+fleur;Eupatorium cannabinum;Eupatoire chanvrine;hemp-agrimony;Asteraceae;;
+fleur;Pulicaria dysenterica;Pulicaire dysentérique;common fleabane;Asteraceae;;
+fleur;Dittrichia viscosa;Inule visqueuse;false yellowhead;Asteraceae;;
+fleur;Arnica montana;Arnica des montagnes;arnica;Asteraceae;toxique;
+fleur;Leontopodium nivale;Edelweiss;edelweiss;Asteraceae;;
+fleur;Calendula officinalis;Souci officinal;pot marigold;Asteraceae;;
+fleur;Calendula arvensis;Souci des champs;field marigold;Asteraceae;;
+fleur;Petasites hybridus;Pétasite hybride;butterbur;Asteraceae;;
+fleur;Cosmos bipinnatus;Cosmos;garden cosmos;Asteraceae;;
+fleur;Zinnia elegans;Zinnia;common zinnia;Asteraceae;;
+fleur;Tagetes patula;Œillet d'Inde;French marigold;Asteraceae;;
+fleur;Dahlia;Dahlia;dahlia;Asteraceae;;
+fleur;Chrysanthemum × morifolium;Chrysanthème des fleuristes;florist's daisy;Asteraceae;;
+fleur;Echinacea purpurea;Échinacée pourpre;purple coneflower;Asteraceae;;
+fleur;Rudbeckia hirta;Rudbeckia hérissée;black-eyed Susan;Asteraceae;;
+fleur;Gazania rigens;Gazania;treasure flower;Asteraceae;;
+fleur;Osteospermum ecklonis;Osteospermum;Cape marguerite;Asteraceae;;
+fleur;Argyranthemum frutescens;Anthémis des fleuristes;marguerite daisy;Asteraceae;;
+fleur;Gerbera jamesonii;Gerbera;Barberton daisy;Asteraceae;;
+fleur;Aster amellus;Aster amelle;European Michaelmas daisy;Asteraceae;;
+fleur;Symphyotrichum novi-belgii;Aster de Virginie;New York aster;Asteraceae;;
+fleur;Jacobaea maritima;Cinéraire maritime;silver ragwort;Asteraceae;toxique;
+fleur;Helichrysum italicum;Immortelle d'Italie;curry plant;Asteraceae;;
+fleur;Cynara cardunculus;Artichaut;artichoke thistle;Asteraceae;;
+fleur;Ranunculus acris;Bouton d'or;meadow buttercup;Ranunculaceae;toxique;
+fleur;Ranunculus repens;Renoncule rampante;creeping buttercup;Ranunculaceae;toxique;
+fleur;Ranunculus bulbosus;Renoncule bulbeuse;bulbous buttercup;Ranunculaceae;toxique;
+fleur;Ranunculus aquatilis;Renoncule aquatique;common water-crowfoot;Ranunculaceae;toxique;
+fleur;Ficaria verna;Ficaire;lesser celandine;Ranunculaceae;toxique;
+fleur;Anemone nemorosa;Anémone des bois;wood anemone;Ranunculaceae;toxique;
+fleur;Anemone hupehensis;Anémone du Japon;Japanese anemone;Ranunculaceae;toxique;
+fleur;Hepatica nobilis;Hépatique à trois lobes;liverleaf;Ranunculaceae;toxique;
+fleur;Pulsatilla vulgaris;Anémone pulsatille;pasqueflower;Ranunculaceae;toxique;
+fleur;Caltha palustris;Populage des marais;marsh marigold;Ranunculaceae;toxique;
+fleur;Trollius europaeus;Trolle d'Europe;globeflower;Ranunculaceae;toxique;
+fleur;Aconitum napellus;Aconit napel;monk's-hood;Ranunculaceae;mortel;Une des plantes les plus toxiques d'Europe, ne pas la toucher à mains nues.
+fleur;Helleborus foetidus;Hellébore fétide;stinking hellebore;Ranunculaceae;toxique;
+fleur;Helleborus niger;Rose de Noël;Christmas rose;Ranunculaceae;toxique;
+fleur;Aquilegia vulgaris;Ancolie commune;common columbine;Ranunculaceae;toxique;
+fleur;Nigella damascena;Nigelle de Damas;love-in-a-mist;Ranunculaceae;;
+fleur;Consolida ajacis;Pied-d'alouette des jardins;rocket larkspur;Ranunculaceae;toxique;
+fleur;Papaver rhoeas;Coquelicot;common poppy;Papaveraceae;toxique;
+fleur;Papaver somniferum;Pavot somnifère;opium poppy;Papaveraceae;toxique;
+fleur;Papaver orientale;Pavot d'Orient;oriental poppy;Papaveraceae;toxique;
+fleur;Eschscholzia californica;Pavot de Californie;California poppy;Papaveraceae;;
+fleur;Chelidonium majus;Grande chélidoine;greater celandine;Papaveraceae;toxique;
+fleur;Fumaria officinalis;Fumeterre officinale;common fumitory;Papaveraceae;;
+fleur;Pseudofumaria lutea;Corydale jaune;yellow corydalis;Papaveraceae;;
+fleur;Glaucium flavum;Glaucière jaune;yellow horned poppy;Papaveraceae;toxique;
+fleur;Lamprocapnos spectabilis;Cœur-de-Marie;bleeding heart;Papaveraceae;toxique;
+fleur;Capsella bursa-pastoris;Capselle bourse-à-pasteur;shepherd's purse;Brassicaceae;;
+fleur;Cardamine pratensis;Cardamine des prés;cuckooflower;Brassicaceae;;
+fleur;Cardamine hirsuta;Cardamine hérissée;hairy bittercress;Brassicaceae;;
+fleur;Alliaria petiolata;Alliaire officinale;garlic mustard;Brassicaceae;;
+fleur;Sinapis arvensis;Moutarde des champs;charlock;Brassicaceae;;
+fleur;Brassica napus;Colza;rapeseed;Brassicaceae;;
+fleur;Raphanus raphanistrum;Ravenelle;wild radish;Brassicaceae;;
+fleur;Diplotaxis tenuifolia;Roquette sauvage;perennial wall-rocket;Brassicaceae;;
+fleur;Lunaria annua;Monnaie-du-pape;honesty;Brassicaceae;;
+fleur;Erysimum cheiri;Giroflée des murailles;wallflower;Brassicaceae;;
+fleur;Hesperis matronalis;Julienne des dames;dame's rocket;Brassicaceae;;
+fleur;Arabidopsis thaliana;Arabette des dames;thale cress;Brassicaceae;;
+fleur;Draba verna;Drave printanière;common whitlowgrass;Brassicaceae;;
+fleur;Lobularia maritima;Alysson maritime;sweet alyssum;Brassicaceae;;
+fleur;Aubrieta deltoidea;Aubriète;aubretia;Brassicaceae;;
+fleur;Iberis sempervirens;Ibéris toujours vert;evergreen candytuft;Brassicaceae;;
+fleur;Stellaria media;Mouron des oiseaux;common chickweed;Caryophyllaceae;;
+fleur;Stellaria holostea;Stellaire holostée;greater stitchwort;Caryophyllaceae;;
+fleur;Silene latifolia;Compagnon blanc;white campion;Caryophyllaceae;;
+fleur;Silene dioica;Compagnon rouge;red campion;Caryophyllaceae;;
+fleur;Silene vulgaris;Silène enflé;bladder campion;Caryophyllaceae;;
+fleur;Silene flos-cuculi;Lychnis fleur-de-coucou;ragged-robin;Caryophyllaceae;;
+fleur;Silene acaulis;Silène acaule;moss campion;Caryophyllaceae;;
+fleur;Silene coronaria;Coquelourde des jardins;rose campion;Caryophyllaceae;;
+fleur;Saponaria officinalis;Saponaire officinale;common soapwort;Caryophyllaceae;toxique;
+fleur;Cerastium fontanum;Céraiste commun;common mouse-ear;Caryophyllaceae;;
+fleur;Dianthus carthusianorum;Œillet des Chartreux;Carthusian pink;Caryophyllaceae;;
+fleur;Dianthus caryophyllus;Œillet des fleuristes;carnation;Caryophyllaceae;;
+fleur;Agrostemma githago;Nielle des blés;common corn-cockle;Caryophyllaceae;toxique;
+fleur;Gypsophila paniculata;Gypsophile;baby's breath;Caryophyllaceae;;
+fleur;Trifolium pratense;Trèfle des prés;red clover;Fabaceae;;
+fleur;Trifolium repens;Trèfle blanc;white clover;Fabaceae;;
+fleur;Trifolium campestre;Trèfle champêtre;hop trefoil;Fabaceae;;
+fleur;Medicago sativa;Luzerne cultivée;alfalfa;Fabaceae;;
+fleur;Medicago lupulina;Luzerne lupuline;black medick;Fabaceae;;
+fleur;Lotus corniculatus;Lotier corniculé;bird's-foot trefoil;Fabaceae;;
+fleur;Vicia sativa;Vesce cultivée;common vetch;Fabaceae;;
+fleur;Vicia cracca;Vesce cracca;tufted vetch;Fabaceae;;
+fleur;Vicia sepium;Vesce des haies;bush vetch;Fabaceae;;
+fleur;Lathyrus pratensis;Gesse des prés;meadow vetchling;Fabaceae;;
+fleur;Lathyrus latifolius;Gesse à larges feuilles;broad-leaved everlasting-pea;Fabaceae;toxique;
+fleur;Lathyrus odoratus;Pois de senteur;sweet pea;Fabaceae;toxique;
+fleur;Melilotus officinalis;Mélilot officinal;yellow sweet clover;Fabaceae;;
+fleur;Melilotus albus;Mélilot blanc;white sweet clover;Fabaceae;;
+fleur;Onobrychis viciifolia;Sainfoin;sainfoin;Fabaceae;;
+fleur;Anthyllis vulneraria;Anthyllide vulnéraire;kidney vetch;Fabaceae;;
+fleur;Securigera varia;Coronille bigarrée;crown vetch;Fabaceae;toxique;
+fleur;Hippocrepis comosa;Hippocrépide à toupet;horseshoe vetch;Fabaceae;;
+fleur;Lupinus polyphyllus;Lupin des jardins;garden lupin;Fabaceae;toxique;
+fleur;Galega officinalis;Galéga officinal;goat's rue;Fabaceae;toxique;
+fleur;Lamium purpureum;Lamier pourpre;red dead-nettle;Lamiaceae;;
+fleur;Lamium album;Lamier blanc;white dead-nettle;Lamiaceae;;
+fleur;Lamium galeobdolon;Lamier jaune;yellow archangel;Lamiaceae;;
+fleur;Lamium maculatum;Lamier maculé;spotted dead-nettle;Lamiaceae;;
+fleur;Lamium amplexicaule;Lamier amplexicaule;henbit dead-nettle;Lamiaceae;;
+fleur;Glechoma hederacea;Lierre terrestre;ground-ivy;Lamiaceae;;
+fleur;Prunella vulgaris;Brunelle commune;selfheal;Lamiaceae;;
+fleur;Ajuga reptans;Bugle rampante;bugle;Lamiaceae;;
+fleur;Salvia pratensis;Sauge des prés;meadow clary;Lamiaceae;;
+fleur;Salvia yangii;Pérovskia;Russian sage;Lamiaceae;;
+fleur;Teucrium chamaedrys;Germandrée petit-chêne;wall germander;Lamiaceae;;
+fleur;Teucrium scorodonia;Germandrée scorodoine;wood sage;Lamiaceae;;
+fleur;Stachys sylvatica;Épiaire des bois;hedge woundwort;Lamiaceae;;
+fleur;Betonica officinalis;Bétoine officinale;betony;Lamiaceae;;
+fleur;Stachys byzantina;Épiaire de Byzance;lamb's ear;Lamiaceae;;
+fleur;Clinopodium vulgare;Clinopode commun;wild basil;Lamiaceae;;
+fleur;Clinopodium nepeta;Calament glanduleux;lesser calamint;Lamiaceae;;
+fleur;Ballota nigra;Ballote noire;black horehound;Lamiaceae;;
+fleur;Galeopsis tetrahit;Galéopsis tétrahit;common hemp-nettle;Lamiaceae;;
+fleur;Nepeta cataria;Herbe-aux-chats;catnip;Lamiaceae;;
+fleur;Lycopus europaeus;Lycope d'Europe;gypsywort;Lamiaceae;;
+fleur;Echium vulgare;Vipérine commune;viper's bugloss;Boraginaceae;toxique;
+fleur;Symphytum officinale;Grande consoude;common comfrey;Boraginaceae;toxique;
+fleur;Myosotis arvensis;Myosotis des champs;field forget-me-not;Boraginaceae;;
+fleur;Myosotis sylvatica;Myosotis des bois;wood forget-me-not;Boraginaceae;;
+fleur;Borago officinalis;Bourrache officinale;borage;Boraginaceae;;
+fleur;Pulmonaria officinalis;Pulmonaire officinale;common lungwort;Boraginaceae;;
+fleur;Buglossoides purpurocaerulea;Grémil pourpre-bleu;purple gromwell;Boraginaceae;;
+fleur;Veronica persica;Véronique de Perse;common field-speedwell;Plantaginaceae;;
+fleur;Veronica chamaedrys;Véronique petit-chêne;germander speedwell;Plantaginaceae;;
+fleur;Veronica hederifolia;Véronique à feuilles de lierre;ivy-leaved speedwell;Plantaginaceae;;
+fleur;Veronica officinalis;Véronique officinale;heath speedwell;Plantaginaceae;;
+fleur;Veronica beccabunga;Véronique des ruisseaux;brooklime;Plantaginaceae;;
+fleur;Digitalis purpurea;Digitale pourpre;foxglove;Plantaginaceae;mortel;Toutes les parties sont très toxiques pour le cœur.
+fleur;Digitalis lutea;Digitale jaune;straw foxglove;Plantaginaceae;mortel;
+fleur;Linaria vulgaris;Linaire commune;common toadflax;Plantaginaceae;;
+fleur;Cymbalaria muralis;Cymbalaire des murs;ivy-leaved toadflax;Plantaginaceae;;
+fleur;Antirrhinum majus;Muflier;snapdragon;Plantaginaceae;;
+fleur;Verbascum thapsus;Molène bouillon-blanc;great mullein;Scrophulariaceae;;
+fleur;Scrophularia nodosa;Scrofulaire noueuse;common figwort;Scrophulariaceae;;
+fleur;Rhinanthus minor;Petit rhinanthe;yellow rattle;Orobanchaceae;;
+fleur;Lathraea clandestina;Lathrée clandestine;purple toothwort;Orobanchaceae;;
+fleur;Daucus carota;Carotte sauvage;wild carrot;Apiaceae;;Confusion possible avec des ombellifères mortelles (ciguës).
+fleur;Heracleum sphondylium;Berce commune;hogweed;Apiaceae;irritant;Sève photosensibilisante (brûlures au soleil).
+fleur;Heracleum mantegazzianum;Berce du Caucase;giant hogweed;Apiaceae;irritant;Sève provoquant de graves brûlures au soleil, ne pas toucher.
+fleur;Anthriscus sylvestris;Anthrisque des bois;cow parsley;Apiaceae;;Confusion possible avec des ombellifères mortelles (ciguës).
+fleur;Conium maculatum;Grande ciguë;poison hemlock;Apiaceae;mortel;Tige tachée de pourpre, odeur d'urine de souris.
+fleur;Aethusa cynapium;Petite ciguë;fool's parsley;Apiaceae;mortel;Confusion possible avec le persil.
+fleur;Oenanthe crocata;Œnanthe safranée;hemlock water-dropwort;Apiaceae;mortel;
+fleur;Cicuta virosa;Ciguë vireuse;cowbane;Apiaceae;mortel;
+fleur;Aegopodium podagraria;Égopode podagraire;ground elder;Apiaceae;;
+fleur;Torilis japonica;Torilis faux-cerfeuil;upright hedge-parsley;Apiaceae;;
+fleur;Chaerophyllum temulum;Cerfeuil penché;rough chervil;Apiaceae;toxique;
+fleur;Foeniculum vulgare;Fenouil commun;fennel;Apiaceae;;
+fleur;Pastinaca sativa;Panais;wild parsnip;Apiaceae;irritant;Sève photosensibilisante.
+fleur;Angelica sylvestris;Angélique des bois;wild angelica;Apiaceae;;
+fleur;Smyrnium olusatrum;Maceron;alexanders;Apiaceae;;
+fleur;Eryngium campestre;Panicaut champêtre;field eryngo;Apiaceae;;
+fleur;Eryngium maritimum;Panicaut maritime;sea holly;Apiaceae;;
+fleur;Crithmum maritimum;Criste-marine;rock samphire;Apiaceae;;
+fleur;Helosciadium nodiflorum;Ache nodiflore;fool's watercress;Apiaceae;;
+fleur;Geranium robertianum;Géranium herbe-à-Robert;herb-Robert;Geraniaceae;;
+fleur;Geranium molle;Géranium mou;dove's-foot crane's-bill;Geraniaceae;;
+fleur;Geranium pratense;Géranium des prés;meadow crane's-bill;Geraniaceae;;
+fleur;Geranium pyrenaicum;Géranium des Pyrénées;hedgerow crane's-bill;Geraniaceae;;
+fleur;Geranium sanguineum;Géranium sanguin;bloody crane's-bill;Geraniaceae;;
+fleur;Geranium dissectum;Géranium découpé;cut-leaved crane's-bill;Geraniaceae;;
+fleur;Erodium cicutarium;Érodium à feuilles de ciguë;common stork's-bill;Geraniaceae;;
+fleur;Pelargonium × hortorum;Géranium des jardins;zonal geranium;Geraniaceae;;
+fleur;Pelargonium peltatum;Géranium-lierre;ivy-leaved pelargonium;Geraniaceae;;
+fleur;Malva sylvestris;Mauve sylvestre;common mallow;Malvaceae;;
+fleur;Malva neglecta;Mauve à feuilles rondes;dwarf mallow;Malvaceae;;
+fleur;Malva moschata;Mauve musquée;musk mallow;Malvaceae;;
+fleur;Alcea rosea;Rose trémière;hollyhock;Malvaceae;;
+fleur;Althaea officinalis;Guimauve officinale;marsh mallow;Malvaceae;;
+fleur;Epilobium hirsutum;Épilobe hérissé;great willowherb;Onagraceae;;
+fleur;Chamaenerion angustifolium;Épilobe en épi;fireweed;Onagraceae;;
+fleur;Oenothera biennis;Onagre bisannuelle;common evening primrose;Onagraceae;;
+fleur;Oenothera lindheimeri;Gaura;white gaura;Onagraceae;;
+fleur;Circaea lutetiana;Circée de Paris;enchanter's nightshade;Onagraceae;;
+fleur;Primula vulgaris;Primevère acaule;primrose;Primulaceae;;
+fleur;Primula veris;Primevère officinale;cowslip;Primulaceae;;
+fleur;Primula elatior;Primevère élevée;oxlip;Primulaceae;;
+fleur;Lysimachia arvensis;Mouron rouge;scarlet pimpernel;Primulaceae;toxique;
+fleur;Lysimachia nummularia;Lysimaque nummulaire;creeping Jenny;Primulaceae;;
+fleur;Lysimachia vulgaris;Lysimaque commune;yellow loosestrife;Primulaceae;;
+fleur;Cyclamen hederifolium;Cyclamen de Naples;ivy-leaved cyclamen;Primulaceae;toxique;
+fleur;Cyclamen persicum;Cyclamen de Perse;florist's cyclamen;Primulaceae;toxique;
+fleur;Soldanella alpina;Soldanelle des Alpes;alpine snowbell;Primulaceae;;
+fleur;Viola odorata;Violette odorante;sweet violet;Violaceae;;
+fleur;Viola riviniana;Violette de Rivinus;common dog-violet;Violaceae;;
+fleur;Viola arvensis;Pensée des champs;field pansy;Violaceae;;
+fleur;Viola tricolor;Pensée sauvage;wild pansy;Violaceae;;
+fleur;Viola × wittrockiana;Pensée des jardins;garden pansy;Violaceae;;
+fleur;Euphorbia helioscopia;Euphorbe réveil-matin;sun spurge;Euphorbiaceae;toxique;Latex irritant.
+fleur;Euphorbia cyparissias;Euphorbe petit-cyprès;cypress spurge;Euphorbiaceae;toxique;Latex irritant.
+fleur;Euphorbia amygdaloides;Euphorbe des bois;wood spurge;Euphorbiaceae;toxique;Latex irritant.
+fleur;Euphorbia peplus;Euphorbe des jardins;petty spurge;Euphorbiaceae;toxique;Latex irritant.
+fleur;Euphorbia characias;Euphorbe characias;Mediterranean spurge;Euphorbiaceae;toxique;Latex irritant.
+fleur;Persicaria maculosa;Renouée persicaire;redshank;Polygonaceae;;
+fleur;Bistorta officinalis;Bistorte;common bistort;Polygonaceae;;
+fleur;Convolvulus arvensis;Liseron des champs;field bindweed;Convolvulaceae;;
+fleur;Calystegia sepium;Liseron des haies;hedge bindweed;Convolvulaceae;;
+fleur;Calystegia soldanella;Liseron des dunes;sea bindweed;Convolvulaceae;;
+fleur;Ipomoea purpurea;Ipomée pourpre;common morning-glory;Convolvulaceae;toxique;
+fleur;Solanum dulcamara;Morelle douce-amère;bittersweet nightshade;Solanaceae;toxique;Baies toxiques.
+fleur;Solanum nigrum;Morelle noire;black nightshade;Solanaceae;toxique;
+fleur;Atropa belladonna;Belladone;deadly nightshade;Solanaceae;mortel;Baies noires très toxiques.
+fleur;Datura stramonium;Datura stramoine;jimsonweed;Solanaceae;mortel;
+fleur;Hyoscyamus niger;Jusquiame noire;black henbane;Solanaceae;mortel;
+fleur;Physalis alkekengi;Amour-en-cage;bladder cherry;Solanaceae;toxique;
+fleur;Petunia × atkinsiana;Pétunia;garden petunia;Solanaceae;;
+fleur;Galium mollugo;Gaillet mollugine;hedge bedstraw;Rubiaceae;;
+fleur;Galium verum;Gaillet jaune;lady's bedstraw;Rubiaceae;;
+fleur;Galium odoratum;Aspérule odorante;sweet woodruff;Rubiaceae;;
+fleur;Sherardia arvensis;Shérardie des champs;field madder;Rubiaceae;;
+fleur;Cruciata laevipes;Gaillet croisette;crosswort;Rubiaceae;;
+fleur;Gentiana lutea;Gentiane jaune;great yellow gentian;Gentianaceae;;Confusion mortelle possible avec le vératre blanc (feuilles opposées chez la gentiane, alternes chez le vératre).
+fleur;Gentiana acaulis;Gentiane acaule;stemless gentian;Gentianaceae;;
+fleur;Gentiana verna;Gentiane printanière;spring gentian;Gentianaceae;;
+fleur;Centaurium erythraea;Petite centaurée;common centaury;Gentianaceae;;
+fleur;Blackstonia perfoliata;Chlore perfoliée;yellow-wort;Gentianaceae;;
+fleur;Campanula rotundifolia;Campanule à feuilles rondes;harebell;Campanulaceae;;
+fleur;Campanula patula;Campanule étalée;spreading bellflower;Campanulaceae;;
+fleur;Campanula trachelium;Campanule gantelée;nettle-leaved bellflower;Campanulaceae;;
+fleur;Campanula glomerata;Campanule agglomérée;clustered bellflower;Campanulaceae;;
+fleur;Campanula rapunculus;Campanule raiponce;rampion bellflower;Campanulaceae;;
+fleur;Campanula portenschlagiana;Campanule des murailles;Dalmatian bellflower;Campanulaceae;;
+fleur;Jasione montana;Jasione des montagnes;sheep's-bit;Campanulaceae;;
+fleur;Phyteuma spicatum;Raiponce en épi;spiked rampion;Campanulaceae;;
+fleur;Lobelia erinus;Lobélie;edging lobelia;Campanulaceae;toxique;
+fleur;Hypericum perforatum;Millepertuis perforé;common St John's wort;Hypericaceae;;
+fleur;Oxalis acetosella;Oxalis petite-oseille;wood sorrel;Oxalidaceae;;
+fleur;Oxalis corniculata;Oxalis corniculé;creeping woodsorrel;Oxalidaceae;;
+fleur;Sedum acre;Orpin âcre;biting stonecrop;Crassulaceae;;
+fleur;Sedum album;Orpin blanc;white stonecrop;Crassulaceae;;
+fleur;Hylotelephium spectabile;Orpin remarquable;showy stonecrop;Crassulaceae;;
+fleur;Bergenia crassifolia;Bergénia;elephant's ears;Saxifragaceae;;
+fleur;Lythrum salicaria;Salicaire commune;purple loosestrife;Lythraceae;;
+fleur;Potentilla reptans;Potentille rampante;creeping cinquefoil;Rosaceae;;
+fleur;Potentilla erecta;Potentille tormentille;tormentil;Rosaceae;;
+fleur;Argentina anserina;Potentille des oies;silverweed;Rosaceae;;
+fleur;Fragaria vesca;Fraisier des bois;wild strawberry;Rosaceae;;
+fleur;Geum urbanum;Benoîte commune;wood avens;Rosaceae;;
+fleur;Filipendula ulmaria;Reine-des-prés;meadowsweet;Rosaceae;;
+fleur;Agrimonia eupatoria;Aigremoine eupatoire;common agrimony;Rosaceae;;
+fleur;Dryas octopetala;Dryade à huit pétales;mountain avens;Rosaceae;;
+fleur;Knautia arvensis;Knautie des champs;field scabious;Caprifoliaceae;;
+fleur;Scabiosa columbaria;Scabieuse colombaire;small scabious;Caprifoliaceae;;
+fleur;Valeriana officinalis;Valériane officinale;common valerian;Caprifoliaceae;;
+fleur;Centranthus ruber;Centranthe rouge;red valerian;Caprifoliaceae;;
+fleur;Dipsacus fullonum;Cardère sauvage;wild teasel;Caprifoliaceae;;
+fleur;Impatiens glandulifera;Balsamine de l'Himalaya;Himalayan balsam;Balsaminaceae;;Espèce exotique envahissante.
+fleur;Impatiens noli-tangere;Balsamine des bois;touch-me-not balsam;Balsaminaceae;;
+fleur;Impatiens walleriana;Impatiente de Waller;busy Lizzie;Balsaminaceae;;
+fleur;Tropaeolum majus;Capucine;garden nasturtium;Tropaeolaceae;;
+fleur;Verbena officinalis;Verveine officinale;common vervain;Verbenaceae;;
+fleur;Verbena bonariensis;Verveine de Buenos Aires;purpletop vervain;Verbenaceae;;
+fleur;Phlox paniculata;Phlox paniculé;garden phlox;Polemoniaceae;;
+fleur;Armeria maritima;Armérie maritime;sea thrift;Plumbaginaceae;;
+fleur;Portulaca grandiflora;Pourpier à grandes fleurs;moss rose;Portulacaceae;;
+fleur;Mirabilis jalapa;Belle-de-nuit;four o'clock flower;Nyctaginaceae;toxique;
+fleur;Carpobrotus edulis;Griffe de sorcière;Hottentot fig;Aizoaceae;;Espèce exotique envahissante.
+fleur;Paeonia lactiflora;Pivoine de Chine;Chinese peony;Paeoniaceae;toxique;
+fleur;Paeonia officinalis;Pivoine officinale;common peony;Paeoniaceae;toxique;
+fleur;Passiflora caerulea;Passiflore bleue;blue passionflower;Passifloraceae;;
+fleur;Linum usitatissimum;Lin cultivé;flax;Linaceae;;
+fleur;Begonia;Bégonia;begonia;Begoniaceae;toxique;
+fleur;Streptocarpus ionanthus;Violette africaine;African violet;Gesneriaceae;;
+fleur;Drosera rotundifolia;Rossolis à feuilles rondes;round-leaved sundew;Droseraceae;;
+fleur;Pinguicula vulgaris;Grassette commune;common butterwort;Lentibulariaceae;;
+fleur;Menyanthes trifoliata;Trèfle d'eau;bogbean;Menyanthaceae;;
+fleur;Nymphaea alba;Nénuphar blanc;European white waterlily;Nymphaeaceae;;
+fleur;Nuphar lutea;Nénuphar jaune;yellow water-lily;Nymphaeaceae;;
+fleur;Nelumbo nucifera;Lotus sacré;sacred lotus;Nelumbonaceae;;
+fleur;Iris pseudacorus;Iris des marais;yellow flag;Iridaceae;toxique;
+fleur;Iris germanica;Iris d'Allemagne;bearded iris;Iridaceae;toxique;
+fleur;Iris foetidissima;Iris fétide;stinking iris;Iridaceae;toxique;
+fleur;Crocus vernus;Crocus printanier;spring crocus;Iridaceae;;Confusion possible avec le colchique, mortel.
+fleur;Gladiolus;Glaïeul;gladiolus;Iridaceae;toxique;
+fleur;Crocosmia × crocosmiiflora;Montbrétia;montbretia;Iridaceae;;
+fleur;Narcissus pseudonarcissus;Jonquille;wild daffodil;Amaryllidaceae;toxique;Bulbe toxique, confusion possible avec l'oignon.
+fleur;Narcissus poeticus;Narcisse des poètes;poet's daffodil;Amaryllidaceae;toxique;
+fleur;Galanthus nivalis;Perce-neige;common snowdrop;Amaryllidaceae;toxique;
+fleur;Leucojum vernum;Nivéole de printemps;spring snowflake;Amaryllidaceae;toxique;
+fleur;Allium ursinum;Ail des ours;wild garlic;Amaryllidaceae;;Confusion mortelle possible avec le muguet, le colchique ou l'arum. L'ail des ours sent l'ail quand on froisse la feuille.
+fleur;Allium vineale;Ail des vignes;crow garlic;Amaryllidaceae;;
+fleur;Allium roseum;Ail rose;rosy garlic;Amaryllidaceae;;
+fleur;Agapanthus praecox;Agapanthe;African lily;Amaryllidaceae;toxique;
+fleur;Hippeastrum;Amaryllis;amaryllis;Amaryllidaceae;toxique;
+fleur;Hyacinthoides non-scripta;Jacinthe des bois;common bluebell;Asparagaceae;toxique;
+fleur;Muscari neglectum;Muscari à grappe;grape hyacinth;Asparagaceae;;
+fleur;Muscari armeniacum;Muscari d'Arménie;Armenian grape hyacinth;Asparagaceae;;
+fleur;Convallaria majalis;Muguet;lily of the valley;Asparagaceae;mortel;Toutes les parties sont toxiques. Confusion possible avec l'ail des ours.
+fleur;Polygonatum multiflorum;Sceau-de-Salomon multiflore;Solomon's seal;Asparagaceae;toxique;
+fleur;Ornithogalum umbellatum;Dame-d'onze-heures;star of Bethlehem;Asparagaceae;toxique;
+fleur;Scilla bifolia;Scille à deux feuilles;alpine squill;Asparagaceae;toxique;
+fleur;Hyacinthus orientalis;Jacinthe d'Orient;common hyacinth;Asparagaceae;toxique;
+fleur;Maianthemum bifolium;Maïanthème à deux feuilles;May lily;Asparagaceae;toxique;
+fleur;Colchicum autumnale;Colchique d'automne;autumn crocus;Colchicaceae;mortel;Confusion possible avec l'ail des ours (feuilles) ou le crocus (fleurs).
+fleur;Veratrum album;Vératre blanc;white hellebore;Melanthiaceae;mortel;Confusion possible avec la gentiane jaune.
+fleur;Paris quadrifolia;Parisette à quatre feuilles;herb Paris;Melanthiaceae;toxique;Baie toxique.
+fleur;Lilium martagon;Lis martagon;martagon lily;Liliaceae;;
+fleur;Lilium candidum;Lis blanc;Madonna lily;Liliaceae;;
+fleur;Tulipa gesneriana;Tulipe des jardins;garden tulip;Liliaceae;toxique;
+fleur;Tulipa sylvestris;Tulipe sauvage;wild tulip;Liliaceae;;
+fleur;Fritillaria meleagris;Fritillaire pintade;snake's head fritillary;Liliaceae;toxique;
+fleur;Erythronium dens-canis;Érythrone dent-de-chien;dog's-tooth violet;Liliaceae;;
+fleur;Hemerocallis fulva;Hémérocalle fauve;orange day-lily;Asphodelaceae;;
+fleur;Asphodelus albus;Asphodèle blanc;white asphodel;Asphodelaceae;;
+fleur;Kniphofia uvaria;Tritoma;red hot poker;Asphodelaceae;;
+fleur;Orchis mascula;Orchis mâle;early-purple orchid;Orchidaceae;;Orchidée souvent protégée, ne pas cueillir.
+fleur;Orchis purpurea;Orchis pourpre;lady orchid;Orchidaceae;;Orchidée souvent protégée, ne pas cueillir.
+fleur;Orchis militaris;Orchis militaire;military orchid;Orchidaceae;;Orchidée souvent protégée, ne pas cueillir.
+fleur;Ophrys apifera;Ophrys abeille;bee orchid;Orchidaceae;;Orchidée souvent protégée, ne pas cueillir.
+fleur;Ophrys sphegodes;Ophrys araignée;early spider-orchid;Orchidaceae;;Orchidée souvent protégée, ne pas cueillir.
+fleur;Anacamptis pyramidalis;Orchis pyramidal;pyramidal orchid;Orchidaceae;;Orchidée souvent protégée, ne pas cueillir.
+fleur;Anacamptis morio;Orchis bouffon;green-winged orchid;Orchidaceae;;Orchidée souvent protégée, ne pas cueillir.
+fleur;Dactylorhiza maculata;Orchis tacheté;heath spotted-orchid;Orchidaceae;;Orchidée souvent protégée, ne pas cueillir.
+fleur;Dactylorhiza fuchsii;Orchis de Fuchs;common spotted-orchid;Orchidaceae;;Orchidée souvent protégée, ne pas cueillir.
+fleur;Himantoglossum hircinum;Orchis bouc;lizard orchid;Orchidaceae;;Orchidée souvent protégée, ne pas cueillir.
+fleur;Neottia ovata;Listère à feuilles ovales;common twayblade;Orchidaceae;;
+fleur;Neottia nidus-avis;Néottie nid-d'oiseau;bird's-nest orchid;Orchidaceae;;
+fleur;Cephalanthera damasonium;Céphalanthère à grandes fleurs;white helleborine;Orchidaceae;;
+fleur;Epipactis helleborine;Épipactis à larges feuilles;broad-leaved helleborine;Orchidaceae;;
+fleur;Platanthera bifolia;Platanthère à deux feuilles;lesser butterfly-orchid;Orchidaceae;;
+fleur;Phalaenopsis;Orchidée Phalaenopsis;moth orchid;Orchidaceae;;
+fleur;Arum maculatum;Arum tacheté;lords-and-ladies;Araceae;toxique;Baies et feuilles toxiques. Confusion possible avec l'ail des ours ou l'oseille.
+fleur;Arum italicum;Arum d'Italie;Italian lords-and-ladies;Araceae;toxique;
+fleur;Zantedeschia aethiopica;Arum d'Éthiopie;calla lily;Araceae;toxique;
+fleur;Spathiphyllum wallisii;Spathiphyllum;peace lily;Araceae;toxique;
+fleur;Anthurium andraeanum;Anthurium;flamingo lily;Araceae;toxique;
+fleur;Canna indica;Balisier;Indian shot;Cannaceae;;
+fleur;Strelitzia reginae;Oiseau de paradis;bird of paradise;Strelitziaceae;;
+fleur;Alisma plantago-aquatica;Plantain d'eau;water-plantain;Alismataceae;;
+fleur;Sagittaria sagittifolia;Sagittaire;arrowhead;Alismataceae;;
+fleur;Butomus umbellatus;Butome en ombelle;flowering rush;Butomaceae;;
+plante;Plantago lanceolata;Plantain lancéolé;ribwort plantain;Plantaginaceae;;
+plante;Plantago major;Grand plantain;greater plantain;Plantaginaceae;;
+plante;Plantago media;Plantain moyen;hoary plantain;Plantaginaceae;;
+plante;Mercurialis annua;Mercuriale annuelle;annual mercury;Euphorbiaceae;toxique;
+plante;Mercurialis perennis;Mercuriale vivace;dog's mercury;Euphorbiaceae;toxique;
+plante;Ricinus communis;Ricin;castor bean;Euphorbiaceae;mortel;Graines mortelles.
+plante;Euphorbia pulcherrima;Poinsettia;poinsettia;Euphorbiaceae;irritant;
+plante;Rumex acetosa;Grande oseille;common sorrel;Polygonaceae;;
+plante;Rumex obtusifolius;Patience à feuilles obtuses;broad-leaved dock;Polygonaceae;;
+plante;Rumex crispus;Patience crépue;curled dock;Polygonaceae;;
+plante;Rumex acetosella;Petite oseille;sheep's sorrel;Polygonaceae;;
+plante;Polygonum aviculare;Renouée des oiseaux;knotgrass;Polygonaceae;;
+plante;Reynoutria japonica;Renouée du Japon;Japanese knotweed;Polygonaceae;;Espèce exotique très envahissante.
+plante;Rheum rhabarbarum;Rhubarbe;rhubarb;Polygonaceae;toxique;Feuilles toxiques, seules les tiges cuites se consomment.
+plante;Chenopodium album;Chénopode blanc;fat-hen;Amaranthaceae;;
+plante;Amaranthus retroflexus;Amarante réfléchie;redroot pigweed;Amaranthaceae;;
+plante;Beta vulgaris;Betterave;beet;Amaranthaceae;;
+plante;Spinacia oleracea;Épinard;spinach;Amaranthaceae;;
+plante;Salicornia europaea;Salicorne;common glasswort;Amaranthaceae;;
+plante;Urtica dioica;Grande ortie;stinging nettle;Urticaceae;irritant;Poils urticants.
+plante;Urtica urens;Ortie brûlante;small nettle;Urticaceae;irritant;Poils urticants.
+plante;Parietaria judaica;Pariétaire de Judée;pellitory-of-the-wall;Urticaceae;irritant;Pollen allergisant.
+plante;Pilea peperomioides;Pilea;Chinese money plant;Urticaceae;;
+plante;Humulus lupulus;Houblon;common hop;Cannabaceae;;
+plante;Galium aparine;Gaillet gratteron;cleavers;Rubiaceae;;
+plante;Rubia peregrina;Garance voyageuse;wild madder;Rubiaceae;;
+plante;Sempervivum tectorum;Joubarbe des toits;common houseleek;Crassulaceae;;
+plante;Umbilicus rupestris;Nombril-de-Vénus;navelwort;Crassulaceae;;
+plante;Crassula ovata;Arbre de jade;jade plant;Crassulaceae;;
+plante;Echeveria;Échévéria;echeveria;Crassulaceae;;
+plante;Kalanchoe blossfeldiana;Kalanchoé;flaming Katy;Crassulaceae;toxique;
+plante;Heuchera;Heuchère;coral bells;Saxifragaceae;;
+plante;Alchemilla vulgaris;Alchémille commune;lady's mantle;Rosaceae;;
+plante;Sanguisorba minor;Petite pimprenelle;salad burnet;Rosaceae;;
+plante;Sambucus ebulus;Sureau yèble;dwarf elder;Adoxaceae;toxique;Baies toxiques, à ne pas confondre avec le sureau noir.
+plante;Portulaca oleracea;Pourpier potager;common purslane;Portulacaceae;;
+plante;Dionaea muscipula;Dionée attrape-mouche;Venus flytrap;Droseraceae;;
+plante;Viscum album;Gui;European mistletoe;Santalaceae;toxique;Baies toxiques.
+plante;Bryonia dioica;Bryone dioïque;white bryony;Cucurbitaceae;mortel;Racine et baies très toxiques.
+plante;Dioscorea communis;Tamier commun;black bryony;Dioscoreaceae;toxique;Baies toxiques.
+plante;Smilax aspera;Salsepareille d'Europe;common smilax;Smilacaceae;;
+plante;Hosta;Hosta;plantain lily;Asparagaceae;;
+plante;Asparagus officinalis;Asperge;asparagus;Asparagaceae;;
+plante;Agave americana;Agave d'Amérique;century plant;Asparagaceae;irritant;
+plante;Yucca gloriosa;Yucca;Spanish dagger;Asparagaceae;;
+plante;Chlorophytum comosum;Plante araignée;spider plant;Asparagaceae;;
+plante;Dracaena trifasciata;Sansevière;snake plant;Asparagaceae;toxique;
+plante;Aloe vera;Aloe vera;aloe vera;Asphodelaceae;;
+plante;Monstera deliciosa;Monstera;Swiss cheese plant;Araceae;toxique;
+plante;Epipremnum aureum;Pothos;golden pothos;Araceae;toxique;
+plante;Dieffenbachia seguine;Dieffenbachia;dumb cane;Araceae;toxique;
+plante;Zamioculcas zamiifolia;Zamioculcas;ZZ plant;Araceae;toxique;
+plante;Philodendron hederaceum;Philodendron grimpant;heartleaf philodendron;Araceae;toxique;
+plante;Lemna minor;Petite lentille d'eau;common duckweed;Araceae;;
+plante;Tradescantia zebrina;Misère;inch plant;Commelinaceae;irritant;
+plante;Typha latifolia;Massette à larges feuilles;broadleaf cattail;Typhaceae;;
+plante;Dactylis glomerata;Dactyle aggloméré;orchard grass;Poaceae;;
+plante;Lolium perenne;Ray-grass anglais;perennial ryegrass;Poaceae;;
+plante;Poa annua;Pâturin annuel;annual meadow-grass;Poaceae;;
+plante;Holcus lanatus;Houlque laineuse;Yorkshire fog;Poaceae;;
+plante;Anthoxanthum odoratum;Flouve odorante;sweet vernal grass;Poaceae;;
+plante;Phragmites australis;Roseau commun;common reed;Poaceae;;
+plante;Briza media;Brize intermédiaire;quaking grass;Poaceae;;
+plante;Arrhenatherum elatius;Fromental;false oat-grass;Poaceae;;
+plante;Phleum pratense;Fléole des prés;timothy;Poaceae;;
+plante;Hordeum murinum;Orge des rats;wall barley;Poaceae;;
+plante;Bromus sterilis;Brome stérile;barren brome;Poaceae;;
+plante;Elymus repens;Chiendent rampant;couch grass;Poaceae;;
+plante;Alopecurus pratensis;Vulpin des prés;meadow foxtail;Poaceae;;
+plante;Setaria viridis;Sétaire verte;green foxtail;Poaceae;;
+plante;Cynodon dactylon;Chiendent pied-de-poule;Bermuda grass;Poaceae;;
+plante;Echinochloa crus-galli;Panic pied-de-coq;barnyard grass;Poaceae;;
+plante;Ammophila arenaria;Oyat;marram grass;Poaceae;;
+plante;Triticum aestivum;Blé tendre;common wheat;Poaceae;;
+plante;Hordeum vulgare;Orge;barley;Poaceae;;
+plante;Avena sativa;Avoine;common oat;Poaceae;;
+plante;Zea mays;Maïs;maize;Poaceae;;
+plante;Cortaderia selloana;Herbe de la pampa;pampas grass;Poaceae;;
+plante;Arundo donax;Canne de Provence;giant reed;Poaceae;;
+plante;Phyllostachys;Bambou;bamboo;Poaceae;;
+plante;Miscanthus sinensis;Miscanthus;Chinese silver grass;Poaceae;;
+plante;Nassella tenuissima;Stipe cheveux d'ange;Mexican feather grass;Poaceae;;
+plante;Carex pendula;Laîche pendante;pendulous sedge;Cyperaceae;;
+plante;Eriophorum angustifolium;Linaigrette à feuilles étroites;common cottongrass;Cyperaceae;;
+plante;Juncus effusus;Jonc épars;soft rush;Juncaceae;;
+plante;Luzula sylvatica;Grande luzule;great wood-rush;Juncaceae;;
+plante;Origanum vulgare;Origan commun;oregano;Lamiaceae;;
+plante;Thymus vulgaris;Thym commun;common thyme;Lamiaceae;;
+plante;Thymus serpyllum;Serpolet;Breckland thyme;Lamiaceae;;
+plante;Salvia officinalis;Sauge officinale;common sage;Lamiaceae;;
+plante;Mentha aquatica;Menthe aquatique;water mint;Lamiaceae;;
+plante;Mentha spicata;Menthe verte;spearmint;Lamiaceae;;
+plante;Mentha suaveolens;Menthe à feuilles rondes;apple mint;Lamiaceae;;
+plante;Melissa officinalis;Mélisse officinale;lemon balm;Lamiaceae;;
+plante;Ocimum basilicum;Basilic;basil;Lamiaceae;;
+plante;Petroselinum crispum;Persil;parsley;Apiaceae;;Confusion possible avec la petite ciguë, mortelle.
+plante;Anethum graveolens;Aneth;dill;Apiaceae;;
+plante;Coriandrum sativum;Coriandre;coriander;Apiaceae;;
+plante;Solanum lycopersicum;Tomate;tomato;Solanaceae;;Feuilles et tiges toxiques.
+plante;Solanum tuberosum;Pomme de terre;potato;Solanaceae;toxique;Feuilles, baies et tubercules verdis toxiques.
+plante;Solanum melongena;Aubergine;eggplant;Solanaceae;;
+plante;Capsicum annuum;Piment, poivron;bell pepper;Solanaceae;;
+plante;Cucurbita pepo;Courgette;zucchini;Cucurbitaceae;;
+plante;Cucurbita maxima;Potiron;winter squash;Cucurbitaceae;;
+plante;Cucumis sativus;Concombre;cucumber;Cucurbitaceae;;
+plante;Cucumis melo;Melon;melon;Cucurbitaceae;;
+plante;Phaseolus vulgaris;Haricot;common bean;Fabaceae;toxique;Graines toxiques crues.
+plante;Pisum sativum;Petit pois;pea;Fabaceae;;
+plante;Vicia faba;Fève;broad bean;Fabaceae;;
+plante;Lactuca sativa;Laitue;lettuce;Asteraceae;;
+plante;Brassica oleracea;Chou;wild cabbage;Brassicaceae;;
+plante;Fragaria × ananassa;Fraisier cultivé;garden strawberry;Rosaceae;;
+plante;Allium schoenoprasum;Ciboulette;chives;Amaryllidaceae;;
+plante;Allium cepa;Oignon;onion;Amaryllidaceae;;
+plante;Allium sativum;Ail cultivé;garlic;Amaryllidaceae;;
+plante;Allium ampeloprasum;Poireau;leek;Amaryllidaceae;;
+plante;Ficus elastica;Caoutchouc;rubber plant;Moraceae;irritant;
+plante;Ficus benjamina;Figuier pleureur;weeping fig;Moraceae;irritant;
+plante;Ficus lyrata;Figuier lyre;fiddle-leaf fig;Moraceae;irritant;
+plante;Schlumbergera;Cactus de Noël;Christmas cactus;Cactaceae;;
+plante;Opuntia ficus-indica;Figuier de Barbarie;Indian fig opuntia;Cactaceae;;
+plante;Echinocactus grusonii;Coussin de belle-mère;golden barrel cactus;Cactaceae;;
+plante;Dypsis lutescens;Palmier Areca;areca palm;Arecaceae;;
+plante;Nephrolepis exaltata;Fougère de Boston;Boston fern;Nephrolepidaceae;;
+plante;Pteridium aquilinum;Fougère aigle;bracken;Dennstaedtiaceae;toxique;
+plante;Dryopteris filix-mas;Fougère mâle;male fern;Dryopteridaceae;toxique;
+plante;Polystichum setiferum;Polystic à soies;soft shield fern;Dryopteridaceae;;
+plante;Athyrium filix-femina;Fougère femelle;lady fern;Athyriaceae;;
+plante;Polypodium vulgare;Polypode commun;common polypody;Polypodiaceae;;
+plante;Asplenium scolopendrium;Scolopendre;hart's-tongue fern;Aspleniaceae;;
+plante;Asplenium trichomanes;Capillaire des murailles;maidenhair spleenwort;Aspleniaceae;;
+plante;Asplenium ruta-muraria;Rue des murailles;wall-rue;Aspleniaceae;;
+plante;Asplenium ceterach;Cétérach;rustyback;Aspleniaceae;;
+plante;Blechnum spicant;Blechne en épi;hard fern;Blechnaceae;;
+plante;Adiantum capillus-veneris;Capillaire de Montpellier;southern maidenhair fern;Pteridaceae;;
+plante;Osmunda regalis;Osmonde royale;royal fern;Osmundaceae;;
+plante;Equisetum arvense;Prêle des champs;field horsetail;Equisetaceae;toxique;
+plante;Equisetum telmateia;Grande prêle;great horsetail;Equisetaceae;toxique;
+plante;Lycopodium clavatum;Lycopode en massue;stag's-horn clubmoss;Lycopodiaceae;;
+plante;Polytrichum commune;Polytric commun;common haircap moss;Polytrichaceae;;
+plante;Hypnum cupressiforme;Hypne cyprès;cypress-leaved plait-moss;Hypnaceae;;
+plante;Thuidium tamariscinum;Thuidie à feuilles de tamaris;common tamarisk-moss;Thuidiaceae;;
+plante;Sphagnum;Sphaigne;peat moss;Sphagnaceae;;
+plante;Tortula muralis;Tortule des murs;wall screw-moss;Pottiaceae;;
+plante;Leucobryum glaucum;Leucobryum glauque;pincushion moss;Leucobryaceae;;
+plante;Dicranum scoparium;Dicrane en balai;broom fork-moss;Dicranaceae;;
+plante;Grimmia pulvinata;Grimmie en coussinet;grey-cushioned grimmia;Grimmiaceae;;
+plante;Marchantia polymorpha;Marchantie polymorphe;common liverwort;Marchantiaceae;;
+lichen;Xanthoria parietina;Xanthorie des murailles;common orange lichen;Teloschistaceae;;
+lichen;Evernia prunastri;Mousse de chêne;oakmoss;Parmeliaceae;;
+lichen;Parmelia sulcata;Parmélie sillonnée;hammered shield lichen;Parmeliaceae;;
+lichen;Hypogymnia physodes;Hypogymnie physode;monk's-hood lichen;Parmeliaceae;;
+lichen;Usnea;Usnée;beard lichen;Parmeliaceae;;
+lichen;Cladonia rangiferina;Lichen des rennes;reindeer lichen;Cladoniaceae;;
+lichen;Physcia adscendens;Physcie ascendante;hooded rosette lichen;Physciaceae;;
+lichen;Lobaria pulmonaria;Lobaire pulmonaire;tree lungwort;Lobariaceae;;
+champignon;Amanita phalloides;Amanite phalloïde;death cap;Amanitaceae;mortel;Responsable de la majorité des intoxications mortelles par les champignons.
+champignon;Amanita virosa;Amanite vireuse;destroying angel;Amanitaceae;mortel;
+champignon;Amanita verna;Amanite printanière;fool's mushroom;Amanitaceae;mortel;
+champignon;Amanita muscaria;Amanite tue-mouches;fly agaric;Amanitaceae;toxique;
+champignon;Amanita pantherina;Amanite panthère;panther cap;Amanitaceae;toxique;Très toxique.
+champignon;Amanita rubescens;Amanite rougissante;blusher;Amanitaceae;toxique;Toxique crue. Confusion possible avec l'amanite panthère.
+champignon;Amanita citrina;Amanite citrine;false death cap;Amanitaceae;toxique;Confusion possible avec l'amanite phalloïde.
+champignon;Amanita caesarea;Amanite des Césars;Caesar's mushroom;Amanitaceae;;Confusion possible avec l'amanite tue-mouches.
+champignon;Amanita fulva;Amanite fauve;tawny grisette;Amanitaceae;;
+champignon;Amanita vaginata;Amanite vaginée;grisette;Amanitaceae;;
+champignon;Agaricus campestris;Rosé des prés;field mushroom;Agaricaceae;;Confusion possible avec des amanites mortelles.
+champignon;Agaricus xanthodermus;Agaric jaunissant;yellow stainer;Agaricaceae;toxique;
+champignon;Agaricus arvensis;Agaric des jachères;horse mushroom;Agaricaceae;;
+champignon;Agaricus bisporus;Champignon de Paris;button mushroom;Agaricaceae;;
+champignon;Agaricus augustus;Agaric auguste;the prince;Agaricaceae;;
+champignon;Macrolepiota procera;Coulemelle;parasol mushroom;Agaricaceae;;Confusion possible avec de petites lépiotes mortelles.
+champignon;Chlorophyllum rhacodes;Lépiote déguenillée;shaggy parasol;Agaricaceae;;
+champignon;Lepiota cristata;Lépiote crêtée;stinking dapperling;Agaricaceae;toxique;
+champignon;Lepiota brunneoincarnata;Lépiote brun-incarnat;deadly dapperling;Agaricaceae;mortel;
+champignon;Coprinus comatus;Coprin chevelu;shaggy ink cap;Agaricaceae;;
+champignon;Lycoperdon perlatum;Vesse-de-loup perlée;common puffball;Agaricaceae;;Jeune, confusion possible avec un œuf d'amanite.
+champignon;Apioperdon pyriforme;Vesse-de-loup en forme de poire;stump puffball;Agaricaceae;;
+champignon;Calvatia gigantea;Vesse-de-loup géante;giant puffball;Agaricaceae;;
+champignon;Cyathus striatus;Cyathe strié;fluted bird's nest;Agaricaceae;;
+champignon;Coprinellus micaceus;Coprin micacé;mica cap;Psathyrellaceae;;
+champignon;Coprinellus disseminatus;Coprin disséminé;fairy inkcap;Psathyrellaceae;;
+champignon;Coprinopsis atramentaria;Coprin noir d'encre;common ink cap;Psathyrellaceae;toxique;Toxique avec l'alcool.
+champignon;Coprinopsis picacea;Coprin pie;magpie inkcap;Psathyrellaceae;toxique;
+champignon;Psathyrella candolleana;Psathyrelle de Candolle;pale brittlestem;Psathyrellaceae;;
+champignon;Lacrymaria lacrymabunda;Psathyrelle veloutée;weeping widow;Psathyrellaceae;;
+champignon;Hypholoma fasciculare;Hypholome en touffe;sulphur tuft;Strophariaceae;toxique;
+champignon;Hypholoma lateritium;Hypholome couleur de brique;brick cap;Strophariaceae;;
+champignon;Stropharia aeruginosa;Strophaire vert-de-gris;verdigris agaric;Strophariaceae;;
+champignon;Kuehneromyces mutabilis;Pholiote changeante;sheathed woodtuft;Strophariaceae;;Confusion mortelle possible avec la galère marginée.
+champignon;Pholiota squarrosa;Pholiote écailleuse;shaggy scalycap;Strophariaceae;toxique;
+champignon;Agrocybe praecox;Agrocybe précoce;spring fieldcap;Strophariaceae;;
+champignon;Cyclocybe cylindracea;Pholiote du peuplier;poplar fieldcap;Tubariaceae;;
+champignon;Galerina marginata;Galère marginée;funeral bell;Hymenogastraceae;mortel;
+champignon;Gymnopilus junonius;Gymnopile remarquable;spectacular rustgill;Hymenogastraceae;toxique;
+champignon;Psilocybe semilanceata;Psilocybe lancéolé;liberty cap;Hymenogastraceae;toxique;Hallucinogène.
+champignon;Hebeloma crustuliniforme;Hébélome échaudé;poisonpie;Hymenogastraceae;toxique;
+champignon;Hygrocybe coccinea;Hygrophore écarlate;scarlet waxcap;Hygrophoraceae;;
+champignon;Hygrocybe conica;Hygrophore conique;blackening waxcap;Hygrophoraceae;toxique;
+champignon;Gliophorus psittacinus;Hygrophore perroquet;parrot waxcap;Hygrophoraceae;;
+champignon;Cuphophyllus pratensis;Hygrophore des prés;meadow waxcap;Hygrophoraceae;;
+champignon;Ampulloclitocybe clavipes;Clitocybe à pied en massue;club foot;Hygrophoraceae;toxique;Toxique avec l'alcool.
+champignon;Tricholoma terreum;Petit-gris;grey knight;Tricholomataceae;;
+champignon;Tricholoma equestre;Tricholome équestre;yellow knight;Tricholomataceae;mortel;Responsable d'intoxications mortelles (atteinte musculaire).
+champignon;Tricholoma pardinum;Tricholome tigré;tiger tricholoma;Tricholomataceae;toxique;
+champignon;Tricholoma saponaceum;Tricholome savonneux;soapy knight;Tricholomataceae;toxique;
+champignon;Tricholoma sulphureum;Tricholome soufré;sulphur knight;Tricholomataceae;toxique;
+champignon;Tricholoma portentosum;Tricholome prétentieux;sooty head;Tricholomataceae;;
+champignon;Lepista nuda;Pied-bleu;wood blewit;Tricholomataceae;;
+champignon;Lepista personata;Pied-violet;field blewit;Tricholomataceae;;
+champignon;Clitocybe nebularis;Clitocybe nébuleux;clouded agaric;Tricholomataceae;toxique;
+champignon;Clitocybe odora;Clitocybe anisé;aniseed funnel;Tricholomataceae;;
+champignon;Clitocybe dealbata;Clitocybe blanchi;ivory funnel;Tricholomataceae;toxique;Très toxique. Confusion possible avec le faux mousseron.
+champignon;Infundibulicybe geotropa;Tête de moine;trooping funnel;Tricholomataceae;;
+champignon;Infundibulicybe gibba;Clitocybe en entonnoir;common funnel;Tricholomataceae;;
+champignon;Paralepista flaccida;Clitocybe inversé;tawny funnel;Tricholomataceae;;
+champignon;Calocybe gambosa;Tricholome de la Saint-Georges;St George's mushroom;Lyophyllaceae;;Confusion mortelle possible avec l'inocybe de Patouillard.
+champignon;Laccaria amethystina;Laccaire améthyste;amethyst deceiver;Hydnangiaceae;;
+champignon;Laccaria laccata;Laccaire laqué;deceiver;Hydnangiaceae;;
+champignon;Mycena pura;Mycène pur;lilac bonnet;Mycenaceae;toxique;
+champignon;Mycena rosea;Mycène rose;rosy bonnet;Mycenaceae;toxique;
+champignon;Mycena galericulata;Mycène en casque;common bonnet;Mycenaceae;;
+champignon;Mycena haematopus;Mycène à pied sanguin;bleeding fairy helmet;Mycenaceae;;
+champignon;Panellus stipticus;Panelle styptique;bitter oysterling;Mycenaceae;;
+champignon;Marasmius oreades;Faux mousseron;fairy ring champignon;Marasmiaceae;;Confusion possible avec le clitocybe blanchi, très toxique.
+champignon;Marasmius rotula;Marasme petite roue;collared parachute;Marasmiaceae;;
+champignon;Gymnopus dryophilus;Collybie des chênes;russet toughshank;Omphalotaceae;;
+champignon;Gymnopus fusipes;Collybie à pied en fuseau;spindle toughshank;Omphalotaceae;;
+champignon;Rhodocollybia butyracea;Collybie beurrée;butter cap;Omphalotaceae;;
+champignon;Omphalotus olearius;Clitocybe de l'olivier;Mediterranean jack-o'-lantern;Omphalotaceae;toxique;Confusion possible avec la girolle.
+champignon;Megacollybia platyphylla;Collybie à larges lames;whitelaced shank;Omphalotaceae;;
+champignon;Flammulina velutipes;Collybie à pied velouté;velvet shank;Physalacriaceae;;
+champignon;Armillaria mellea;Armillaire couleur de miel;honey fungus;Physalacriaceae;toxique;Toxique crue ou mal cuite.
+champignon;Mucidula mucida;Collybie muqueuse;porcelain fungus;Physalacriaceae;;
+champignon;Hymenopellis radicata;Collybie radicante;rooting shank;Physalacriaceae;;
+champignon;Pleurotus ostreatus;Pleurote en huître;oyster mushroom;Pleurotaceae;;
+champignon;Pleurotus eryngii;Pleurote du panicaut;king trumpet;Pleurotaceae;;
+champignon;Schizophyllum commune;Schizophylle commun;split gill;Schizophyllaceae;;
+champignon;Inosperma erubescens;Inocybe de Patouillard;deadly fibrecap;Inocybaceae;mortel;
+champignon;Inocybe geophylla;Inocybe à lames terreuses;white fibrecap;Inocybaceae;toxique;
+champignon;Entoloma sinuatum;Entolome livide;livid pinkgill;Entolomataceae;toxique;
+champignon;Clitopilus prunulus;Meunier;the miller;Entolomataceae;;Confusion possible avec des clitocybes blancs toxiques.
+champignon;Pluteus cervinus;Plutée couleur de cerf;deer shield;Pluteaceae;;
+champignon;Volvariella bombycina;Volvaire soyeuse;silky rosegill;Pluteaceae;;
+champignon;Volvopluteus gloiocephalus;Volvaire gluante;stubble rosegill;Pluteaceae;;
+champignon;Cortinarius orellanus;Cortinaire couleur de rocou;fool's webcap;Cortinariaceae;mortel;Atteinte rénale tardive.
+champignon;Cortinarius rubellus;Cortinaire très joli;deadly webcap;Cortinariaceae;mortel;
+champignon;Cortinarius violaceus;Cortinaire violet;violet webcap;Cortinariaceae;;
+champignon;Bolbitius titubans;Bolbitie jaune d'œuf;yellow fieldcap;Bolbitiaceae;;
+champignon;Fistulina hepatica;Langue-de-bœuf;beefsteak fungus;Fistulinaceae;;
+champignon;Clathrus ruber;Clathre rouge;red cage;Phallaceae;;
+champignon;Clathrus archeri;Anthurus d'Archer;devil's fingers;Phallaceae;;
+champignon;Phallus impudicus;Phallus impudique;common stinkhorn;Phallaceae;;
+champignon;Mutinus caninus;Phallus du chien;dog stinkhorn;Phallaceae;;
+champignon;Boletus edulis;Cèpe de Bordeaux;penny bun;Boletaceae;;Confusion possible avec le bolet amer ou le bolet de Satan.
+champignon;Boletus aereus;Cèpe bronzé;bronze bolete;Boletaceae;;
+champignon;Boletus reticulatus;Cèpe d'été;summer cep;Boletaceae;;
+champignon;Boletus pinophilus;Cèpe des pins;pine bolete;Boletaceae;;
+champignon;Imleria badia;Bolet bai;bay bolete;Boletaceae;;
+champignon;Leccinum scabrum;Bolet rude;birch bolete;Boletaceae;;
+champignon;Rubroboletus satanas;Bolet de Satan;Satan's bolete;Boletaceae;toxique;
+champignon;Neoboletus luridiformis;Bolet à pied rouge;scarletina bolete;Boletaceae;;
+champignon;Suillellus luridus;Bolet blafard;lurid bolete;Boletaceae;toxique;Toxique avec l'alcool.
+champignon;Tylopilus felleus;Bolet amer;bitter bolete;Boletaceae;;Non toxique mais immangeable (amer).
+champignon;Xerocomellus chrysenteron;Bolet à chair jaune;red cracking bolete;Boletaceae;;
+champignon;Xerocomus subtomentosus;Bolet subtomenteux;suede bolete;Boletaceae;;
+champignon;Caloboletus calopus;Bolet à beau pied;bitter beech bolete;Boletaceae;;
+champignon;Chalciporus piperatus;Bolet poivré;peppery bolete;Boletaceae;;
+champignon;Suillus luteus;Nonnette voilée;slippery jack;Suillaceae;;
+champignon;Suillus granulatus;Bolet granulé;weeping bolete;Suillaceae;;
+champignon;Suillus grevillei;Bolet élégant;larch bolete;Suillaceae;;
+champignon;Gyroporus cyanescens;Bolet bleuissant;cornflower bolete;Gyroporaceae;;
+champignon;Scleroderma citrinum;Scléroderme commun;common earthball;Sclerodermataceae;toxique;Confusion possible avec une vesse-de-loup.
+champignon;Paxillus involutus;Paxille enroulé;brown rollrim;Paxillaceae;mortel;Peut provoquer une réaction immunitaire mortelle.
+champignon;Tapinella atrotomentosa;Paxille à pied noir;velvet rollrim;Tapinellaceae;;
+champignon;Hygrophoropsis aurantiaca;Fausse girolle;false chanterelle;Hygrophoropsidaceae;;
+champignon;Chroogomphus rutilus;Gomphide rutilant;copper spike;Gomphidiaceae;;
+champignon;Astraeus hygrometricus;Astrée hygrométrique;barometer earthstar;Diplocystidiaceae;;
+champignon;Russula cyanoxantha;Russule charbonnière;charcoal burner;Russulaceae;;
+champignon;Russula emetica;Russule émétique;the sickener;Russulaceae;toxique;
+champignon;Russula virescens;Russule verdoyante;greencracked brittlegill;Russulaceae;;
+champignon;Russula ochroleuca;Russule ocre et blanche;ochre brittlegill;Russulaceae;;
+champignon;Russula nigricans;Russule noircissante;blackening brittlegill;Russulaceae;;
+champignon;Russula fellea;Russule de fiel;geranium brittlegill;Russulaceae;toxique;
+champignon;Lactarius deliciosus;Lactaire délicieux;saffron milkcap;Russulaceae;;
+champignon;Lactarius deterrimus;Lactaire de l'épicéa;false saffron milkcap;Russulaceae;;
+champignon;Lactarius torminosus;Lactaire à toison;woolly milkcap;Russulaceae;toxique;
+champignon;Lactarius quietus;Lactaire tranquille;oakbug milkcap;Russulaceae;;
+champignon;Lactarius turpis;Lactaire plombé;ugly milkcap;Russulaceae;toxique;
+champignon;Lactarius chrysorrheus;Lactaire à lait jaune;yellowdrop milkcap;Russulaceae;toxique;
+champignon;Lactifluus piperatus;Lactaire poivré;peppery milkcap;Russulaceae;;
+champignon;Lactifluus vellereus;Lactaire velouté;fleecy milkcap;Russulaceae;;
+champignon;Stereum hirsutum;Stérée hirsute;hairy curtain crust;Stereaceae;;
+champignon;Hericium erinaceus;Hydne hérisson;lion's mane;Hericiaceae;;
+champignon;Cantharellus cibarius;Girolle;golden chanterelle;Hydnaceae;;Confusion possible avec le clitocybe de l'olivier (toxique) ou la fausse girolle.
+champignon;Craterellus cornucopioides;Trompette-de-la-mort;horn of plenty;Hydnaceae;;
+champignon;Craterellus tubaeformis;Chanterelle en tube;winter chanterelle;Hydnaceae;;
+champignon;Hydnum repandum;Pied-de-mouton;wood hedgehog;Hydnaceae;;
+champignon;Clavulina cristata;Clavaire crêtée;crested coral;Clavulinaceae;;
+champignon;Ramaria formosa;Clavaire élégante;salmon coral;Gomphaceae;toxique;
+champignon;Gomphus clavatus;Gomphe clavé;pig's ear;Gomphaceae;;
+champignon;Fomes fomentarius;Amadouvier;tinder fungus;Polyporaceae;;
+champignon;Ganoderma applanatum;Ganoderme aplani;artist's bracket;Polyporaceae;;
+champignon;Ganoderma lucidum;Ganoderme luisant;lacquered bracket;Polyporaceae;;
+champignon;Trametes versicolor;Tramète versicolore;turkey tail;Polyporaceae;;
+champignon;Trametes gibbosa;Tramète bossue;lumpy bracket;Polyporaceae;;
+champignon;Daedaleopsis confragosa;Tramète rougissante;blushing bracket;Polyporaceae;;
+champignon;Cerioporus squamosus;Polypore écailleux;dryad's saddle;Polyporaceae;;
+champignon;Laetiporus sulphureus;Polypore soufré;chicken of the woods;Laetiporaceae;;
+champignon;Fomitopsis betulina;Polypore du bouleau;birch polypore;Fomitopsidaceae;;
+champignon;Fomitopsis pinicola;Polypore marginé;red-belted conk;Fomitopsidaceae;;
+champignon;Meripilus giganteus;Polypore géant;giant polypore;Meripilaceae;;
+champignon;Grifola frondosa;Poule des bois;hen-of-the-woods;Grifolaceae;;
+champignon;Sparassis crispa;Sparassis crépu;cauliflower fungus;Sparassidaceae;;
+champignon;Inonotus hispidus;Polypore hérissé;shaggy bracket;Hymenochaetaceae;;
+champignon;Auricularia auricula-judae;Oreille-de-Judas;jelly ear;Auriculariaceae;;
+champignon;Tremella mesenterica;Trémelle mésentérique;yellow brain;Tremellaceae;;
+champignon;Calocera viscosa;Calocère visqueuse;yellow stagshorn;Dacrymycetaceae;;
+champignon;Geastrum triplex;Géastre à trois couches;collared earthstar;Geastraceae;;
+champignon;Morchella esculenta;Morille commune;common morel;Morchellaceae;toxique;Toxique crue ou mal cuite. Confusion possible avec le gyromitre, mortel.
+champignon;Gyromitra esculenta;Gyromitre;false morel;Discinaceae;mortel;
+champignon;Helvella crispa;Helvelle crépue;white saddle;Helvellaceae;toxique;
+champignon;Helvella lacunosa;Helvelle lacuneuse;elfin saddle;Helvellaceae;toxique;
+champignon;Aleuria aurantia;Pézize orangée;orange peel fungus;Pyronemataceae;;
+champignon;Sarcoscypha coccinea;Pézize écarlate;scarlet elf cup;Sarcoscyphaceae;;
+champignon;Tuber melanosporum;Truffe noire du Périgord;Périgord black truffle;Tuberaceae;;
+champignon;Tuber aestivum;Truffe d'été;summer truffle;Tuberaceae;;
+champignon;Xylaria hypoxylon;Xylaire du bois;candlesnuff fungus;Xylariaceae;;
+champignon;Xylaria polymorpha;Xylaire polymorphe;dead man's fingers;Xylariaceae;;
+champignon;Daldinia concentrica;Daldinie concentrique;King Alfred's cakes;Hypoxylaceae;;

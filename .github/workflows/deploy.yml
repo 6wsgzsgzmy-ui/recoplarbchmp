@@ -1,0 +1,92 @@
+name: Construire et publier Sylva
+
+# À chaque push sur main (ou master, nom par défaut de certaines apps Git) : construit le modèle
+# d'IA (mis en cache tant que la liste d'espèces ne change pas), assemble le site et le publie sur GitHub Pages.
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+    inputs:
+      reconstruire:
+        description: "Reconstruire le modèle même s'il est en cache"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+env:
+  # Modèle OpenCLIP utilisé. Pour revenir à BioCLIP : variable de dépôt MODEL_ID = imageomics/bioclip
+  MODEL_ID: ${{ vars.MODEL_ID || 'imageomics/biocap' }}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+
+      - name: ONNX Runtime Web
+        run: npm ci --no-audit --no-fund
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Cache du modèle
+        id: model-cache
+        uses: actions/cache@v5
+        with:
+          path: build/model
+          key: model-v1-${{ env.MODEL_ID }}-${{ hashFiles('data/*.csv', 'tools/*.py', 'tools/requirements.txt') }}-${{ inputs.reconstruire && github.run_id || 'stable' }}
+
+      - name: Installer PyTorch (CPU) et les outils
+        if: steps.model-cache.outputs.cache-hit != 'true'
+        run: |
+          python -m pip install --upgrade pip
+          pip install "torch==2.16.0" torchvision --index-url https://download.pytorch.org/whl/cpu \
+            || pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          pip install -r tools/requirements.txt
+
+      - name: Construire le modèle (téléchargement + conversion ONNX + empreintes des espèces)
+        if: steps.model-cache.outputs.cache-hit != 'true'
+        run: python tools/build_model.py --model "$MODEL_ID" --out build/model --work build/work
+
+      - name: Descriptions Wikipédia
+        if: steps.model-cache.outputs.cache-hit != 'true'
+        continue-on-error: true
+        run: python tools/fetch_descriptions.py --out build/model/descriptions.json
+
+      - name: Auto-évaluation sur des photos Wikipédia (indicatif)
+        if: steps.model-cache.outputs.cache-hit != 'true'
+        continue-on-error: true
+        run: python tools/evaluate.py --model-dir build/model --work build/work
+
+      - name: Assembler le site
+        run: python tools/assemble_site.py --model-dir build/model --out _site --build-id "${GITHUB_SHA::12}"
+
+      - uses: actions/configure-pages@v6
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

@@ -1,0 +1,7 @@
+# PyTorch s'installe à part, en version CPU (voir .github/workflows/deploy.yml ou le README).
+open_clip_torch==4.3.0
+onnx==1.24.0
+onnxscript==0.7.2
+onnxruntime==1.32.0
+numpy>=2.0
+pillow>=10.0

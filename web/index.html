@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#06100b">
+  <meta name="color-scheme" content="dark">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Sylva">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="description" content="Reconnaissez en direct plantes, fleurs, arbres et champignons avec la caméra, sans prendre de photo.">
+  <title>Sylva · plantes et champignons en direct</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <main id="app" data-phase="intro">
+    <video id="video" playsinline muted autoplay disablepictureinpicture></video>
+    <div class="shade" aria-hidden="true"></div>
+
+    <div id="reticle" class="reticle" data-state="idle" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+    <header class="topbar">
+      <button id="statusPill" class="pill glass" type="button" aria-label="État et réglages">
+        <span class="dot" aria-hidden="true"></span><span id="statusText">Démarrage…</span>
+      </button>
+      <div class="top-actions">
+        <button id="torchBtn" class="round glass" type="button" aria-label="Lampe" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2h8l-1.2 5H9.2zM9.2 8h5.6l-1 4v9.5a1 1 0 0 1-1 1h-1.6a1 1 0 0 1-1-1V12z" fill="currentColor"/></svg>
+        </button>
+        <button id="settingsBtn" class="round glass" type="button" aria-label="Réglages">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8.6a3.4 3.4 0 1 0 0 6.8 3.4 3.4 0 0 0 0-6.8Zm8.3 4.9-1.9-.4a6.9 6.9 0 0 1-.7 1.6l1.1 1.6-1.6 1.6-1.6-1.1a6.9 6.9 0 0 1-1.6.7l-.4 1.9h-2.2l-.4-1.9a6.9 6.9 0 0 1-1.6-.7l-1.6 1.1-1.6-1.6 1.1-1.6a6.9 6.9 0 0 1-.7-1.6l-1.9-.4v-2.2l1.9-.4c.2-.6.4-1.1.7-1.6L5.2 6.9l1.6-1.6 1.6 1.1c.5-.3 1-.5 1.6-.7l.4-1.9h2.2l.4 1.9c.6.2 1.1.4 1.6.7l1.6-1.1 1.6 1.6-1.1 1.6c.3.5.5 1 .7 1.6l1.9.4z" fill="currentColor"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="controls">
+      <button id="zoomBtn" class="round glass small-text" type="button" aria-label="Zoom">1×</button>
+      <button id="pauseBtn" class="round glass" type="button" aria-label="Mettre en pause">
+        <svg class="ic-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="5" width="4" height="14" rx="1.2" fill="currentColor"/><rect x="13.5" y="5" width="4" height="14" rx="1.2" fill="currentColor"/></svg>
+        <svg class="ic-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6a.8.8 0 0 0 1.2.7l10.6-6.8a.8.8 0 0 0 0-1.4L9.2 4.5A.8.8 0 0 0 8 5.2Z" fill="currentColor"/></svg>
+      </button>
+    </div>
+
+    <section id="card" class="card glass" data-mode="hint" aria-live="polite">
+      <div class="grabber" aria-hidden="true"></div>
+      <div class="hint">
+        <span class="hint-icon" id="hintIcon" aria-hidden="true">🔎</span>
+        <div>
+          <p id="hintText">Visez une plante, une fleur, un arbre ou un champignon.</p>
+          <p id="hintSub" class="hint-sub"></p>
+        </div>
+      </div>
+
+      <div class="result">
+        <div class="chips">
+          <span id="catChip" class="chip"></span>
+          <span id="toxChip" class="chip tox" hidden></span>
+          <span id="sourceChip" class="chip source" hidden></span>
+          <span id="confText" class="conf"></span>
+        </div>
+        <div class="title-row">
+          <img id="thumb" class="thumb" alt="" crossorigin="anonymous" referrerpolicy="no-referrer" hidden>
+          <div class="titles">
+            <h2 id="nameEl"></h2>
+            <p class="sci"><i id="sciEl"></i><span id="famEl"></span></p>
+          </div>
+        </div>
+        <div class="confbar" aria-hidden="true"><i id="confBar"></i></div>
+        <div id="caution" class="caution" hidden></div>
+        <p id="descText" class="desc"></p>
+        <div class="more">
+          <a id="descLink" class="wiki" target="_blank" rel="noopener" hidden>Lire sur Wikipédia ›</a>
+          <button id="plantnetLine" class="plantnet" type="button" hidden></button>
+          <div id="altsBox" class="alts" hidden>
+            <p class="alts-title">Autres possibilités</p>
+            <div id="altsList" class="alts-list"></div>
+          </div>
+          <button id="resumeBtn" class="secondary resume" type="button">Reprendre l’analyse</button>
+          <p class="disclaimer">Sylva peut se tromper : vérifiez avant de cueillir, de toucher ou de consommer.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="intro" class="intro">
+      <div class="intro-inner">
+        <img src="icons/icon-192.png" class="logo" alt="" width="84" height="84">
+        <h1>Sylva</h1>
+        <p class="tagline">Plantes, fleurs, arbres et champignons reconnus en direct, sans prendre de photo.</p>
+        <ul class="points">
+          <li><b>Visez, c'est tout.</b> L'analyse est continue : le nom et une brève description s'affichent en temps réel.</li>
+          <li><b>Tout se passe sur l'appareil.</b> Après le premier lancement, Sylva fonctionne même sans réseau.</li>
+          <li class="warn"><b>Champignons :</b> ne consommez jamais une cueillette sur la foi d'une application.</li>
+        </ul>
+        <div id="introProgress" class="progress" hidden>
+          <div class="bar"><i id="introBar"></i></div>
+          <p id="introProgressText"></p>
+        </div>
+        <p id="introError" class="intro-error" hidden></p>
+        <button id="startBtn" class="primary" type="button">Activer la caméra</button>
+        <p id="introNote" class="muted small"></p>
+      </div>
+    </section>
+
+    <div id="toast" class="toast glass" hidden></div>
+  </main>
+
+  <dialog id="settings" class="sheet">
+    <form method="dialog">
+      <header class="sheet-head">
+        <h2>Réglages</h2>
+        <button class="round plain" value="close" aria-label="Fermer">✕</button>
+      </header>
+
+      <section>
+        <h3>Moteur d'analyse</h3>
+        <div class="segmented" role="radiogroup" aria-label="Moteur d'analyse">
+          <label><input type="radio" name="engine" value="auto"><span>Auto</span></label>
+          <label><input type="radio" name="engine" value="webgpu"><span>GPU</span></label>
+          <label><input type="radio" name="engine" value="wasm"><span>CPU</span></label>
+        </div>
+        <p id="engineInfo" class="muted small"></p>
+      </section>
+
+      <section>
+        <h3>Avis de Pl@ntNet <span class="badge">facultatif</span></h3>
+        <p class="muted small">Pour encore plus de précision sur les plantes (pas les champignons), Sylva peut demander l'avis de Pl@ntNet quand l'image est stable : une image de la zone visée lui est alors envoyée, rien n'est enregistré sur l'appareil. Créez une clé gratuite sur <a href="https://my.plantnet.org/" target="_blank" rel="noopener">my.plantnet.org</a> et autorisez-y le domaine <code id="originCode"></code>.</p>
+        <div class="field-row">
+          <input id="plantnetKey" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Clé API Pl@ntNet">
+          <button id="plantnetSave" type="button" class="secondary">Enregistrer</button>
+        </div>
+        <p id="plantnetInfo" class="muted small"></p>
+      </section>
+
+      <section>
+        <h3>À propos</h3>
+        <p id="aboutText" class="muted small"></p>
+        <p id="selftestText" class="muted small" hidden></p>
+        <p class="muted small">Sylva peut se tromper. Ne consommez jamais une plante ou un champignon sur la seule foi d'une application : faites vérifier par un pharmacien ou une association mycologique. En cas d'intoxication, appelez le 15 ou un centre antipoison.</p>
+        <p class="muted small">Descriptions : Wikipédia (licence CC BY-SA 4.0). Modèle de reconnaissance : BioCAP / BioCLIP (Imageomics Institute, licence MIT). L'avis facultatif utilise l'API de reconnaissance Pl@ntNet.</p>
+        <button id="clearCache" type="button" class="danger">Supprimer le modèle téléchargé</button>
+      </section>
+    </form>
+  </dialog>
+</body>
+</html>
